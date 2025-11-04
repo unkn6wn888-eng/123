@@ -1,0 +1,21 @@
+{
+  "name": "m8flix",
+  "version": "1.0.0",
+  "description": "Movie database web application using TMDb API",
+  "type": "module",
+  "main": "serve.js",
+  "scripts": {
+    "start": "node serve.js"
+  },
+  "keywords": [
+    "movies",
+    "tmdb",
+    "streaming"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.1",
+    "cheerio": "^1.1.2"
+  }
+}

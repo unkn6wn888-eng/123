@@ -1,0 +1,193 @@
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #141414;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Header backdrop blur on scroll */
+.header-scrolled {
+    background: linear-gradient(180deg, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.85) 100%);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* Movie card hover effects */
+.movie-card {
+    transition: transform 0.3s ease;
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+.movie-card:hover {
+    transform: scale(1.05);
+}
+
+/* Carousel styles */
+.carousel-container {
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #888 #141414;
+}
+
+.carousel-container::-webkit-scrollbar {
+    height: 6px;
+}
+
+/* Hero section gradient overlay */
+.hero-gradient {
+    background: linear-gradient(to right, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.3) 50%, rgba(0,0,0,0.9) 100%),
+                linear-gradient(to top, rgba(0,0,0,0.9) 0%, transparent 50%);
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* Button styles */
+.btn-primary {
+    background-color: #FF6B00;
+    color: white;
+    padding: 0.75rem 2rem;
+    border-radius: 0.375rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(255, 107, 0, 0.3);
+}
+
+.btn-primary:hover {
+    background-color: #E55D00;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 107, 0, 0.4);
+}
+
+.btn-secondary {
+    background-color: rgba(109, 109, 110, 0.7);
+    color: white;
+    padding: 0.75rem 2rem;
+    border-radius: 0.375rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-secondary:hover {
+    background-color: rgba(109, 109, 110, 0.9);
+    transform: translateY(-2px);
+}
+
+/* Movie detail page styles */
+.movie-detail-backdrop {
+    position: relative;
+    height: 70vh;
+    background-size: cover;
+    background-position: center;
+}
+
+.movie-detail-backdrop::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to bottom, transparent 0%, rgba(0,0,0,0.8) 70%, #000 100%);
+}
+
+/* Rating badge */
+.rating-badge {
+    display: inline-flex;
+    align-items: center;
+    background-color: rgba(255, 107, 0, 0.2);
+    border: 2px solid #FF6B00;
+    border-radius: 9999px;
+    padding: 0.25rem 0.75rem;
+    font-weight: 700;
+    color: #FF6B00;
+}
+
+/* Grid responsive */
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1.5rem;
+}
+
+@media (max-width: 640px) {
+    .movie-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 1rem;
+    }
+}
+
+/* Mobile improvements */
+@media (max-width: 768px) {
+    .hero-gradient h1 {
+        font-size: 2rem !important;
+    }
+    
+    .hero-gradient p {
+        font-size: 0.875rem;
+        line-clamp: 2;
+    }
+    
+    .carousel-container {
+        padding-left: 0.5rem;
+        padding-right: 0.5rem;
+    }
+    
+    .movie-card {
+        min-width: 140px !important;
+    }
+    
+    .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .movie-card {
+        min-width: 120px !important;
+    }
+    
+    header .flex.items-center.space-x-8 nav {
+        display: none;
+    }
+    
+    #searchInput {
+        width: 180px !important;
+    }
+}

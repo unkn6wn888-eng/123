@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>m8flix - Movies</title>
+    <script>
+        // Check authentication FIRST - before any rendering
+        if (!sessionStorage.getItem('m8flix_auth')) {
+            window.location.href = '/login.html';
+        }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        netflix: '#FF6B00',
+                        primary: '#FF6B00',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-black text-white min-h-screen">
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" id="header">
+        <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+            <div class="flex items-center space-x-8">
+                <div class="flex items-center cursor-pointer hover:opacity-80 transition-opacity" onclick="navigateTo('/')">
+                    <h1 class="text-primary text-3xl font-bold">m8flix</h1>
+                    <span class="ml-2 px-2 py-0.5 text-xs font-semibold bg-primary text-white rounded">BETA</span>
+                </div>
+                <nav class="hidden md:flex space-x-6">
+                    <a href="#" onclick="navigateToSection('home'); return false;" class="hover:text-primary transition cursor-pointer">Inicio</a>
+                    <a href="#" onclick="navigateToSection('trending'); return false;" class="hover:text-primary transition cursor-pointer">Tendencias</a>
+                    <a href="#" onclick="navigateToSection('popular'); return false;" class="hover:text-primary transition cursor-pointer">Popular</a>
+                    <a href="#" onclick="navigateTo('/series'); return false;" class="hover:text-primary transition cursor-pointer">Series</a>
+                </nav>
+            </div>
+            <div class="flex items-center space-x-4">
+                <div class="relative">
+                    <input 
+                        type="text" 
+                        id="searchInput"
+                        placeholder="Buscar películas..."
+                        class="bg-gray-900 text-white px-4 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary w-64"
+                    >
+                    <button onclick="searchMovies()" class="absolute right-2 top-1/2 transform -translate-y-1/2 text-gray-400 hover:text-white">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="app" class="pt-20">
+        <!-- Content will be rendered here by JavaScript -->
+    </main>
+
+    <!-- Loading Indicator -->
+    <div id="loading" class="hidden fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center z-50">
+        <div class="text-center">
+            <div class="inline-block animate-spin rounded-full h-16 w-16 border-t-4 border-b-4 border-netflix"></div>
+            <p class="mt-4 text-xl">Cargando...</p>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script type="module" src="api.js"></script>
+    <script type="module" src="components.js"></script>
+    <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html dir=ltr lang=es-MX prefix="og: https://ogp.me/ns#">
+<head>
+	<meta charset="UTF-8">
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="apple-mobile-web-app-status-bar-style" content="black">
+	<meta name="mobile-web-app-capable" content="yes">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<meta name="theme-color" content="#000000">
+	<link rel='shortcut icon' href=/templates/RePelisHD/images/favicon.png type=image/x-icon>
+	<meta charset="utf-8">
+<title>Ver Entrevías (2022) Online HD en Español | RePelisHD</title>
+<meta name="description" content="Descargar película o Ver Entrevías online en español, latino, castellano en HD Gratis, La historia de Tirso Abantos, un hombre de principios cuya existencia sosegada y rutinaria da un vuelco cuando su nieta adolescente irrumpe de lleno en su vida. La historia de Tirso Abantos, un hombre de principios cuya existencia sosegada y rutinaria da un vuelco cuando su nieta adolescente">
+<meta name="keywords" content="Entrevías online, ver Entrevías online, Entrevías 2022, Descargar Entrevías gratis, Entrevías online español, Entrevías online latino, Entrevías online castellano">
+<meta name="generator" content="RePelisHD - Ver Películas Online en Español (https://repelishd.cam/)">
+<meta property="og:site_name" content="RePelisHD - Ver Películas Online en Español latino, castellano Gratis">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Entrevías">
+<meta property="og:description" content="La historia de Tirso Abantos, un hombre de principios cuya existencia sosegada y rutinaria da un vuelco cuando su nieta adolescente irrumpe de lleno en su vida. La historia de Tirso Abantos, un hombre de principios cuya existencia sosegada y rutinaria da un vuelco cuando su nieta adolescente">
+<link rel="search" type="application/opensearchdescription+xml" href="https://repelishd.city/index.php?do=opensearch" title="RePelisHD - Ver Películas Online en Español latino, castellano Gratis">
+<link rel="canonical" href="https://repelishd.city/ver-pelicula/9662-entrevias-online-espanol.html">
+	<link rel="stylesheet" href="/templates/RePelisHD/css/style.min.css">
+	<link rel="stylesheet" href="/templates/RePelisHD/css/global.css">
+	<link rel="stylesheet" href="/templates/RePelisHD/css/engine.css">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto%3A300%2C400%2C500%2C700&#038;ver=2.5.5">
+	<link rel="stylesheet" href="/templates/RePelisHD/css/all.min.css">
+	<link rel="stylesheet" href="/templates/RePelisHD/css/front.owl.min.css">
+	<link rel="stylesheet" href="/templates/RePelisHD/css/front.icons.css">
+	<link rel="stylesheet" href="/templates/RePelisHD/css/front.crollbar.min.css">
+	<link rel="stylesheet" href="/templates/RePelisHD/css/front.style.min.css?v9">
+	<link rel="stylesheet" href="/templates/RePelisHD/css/colors.dark.min.css">
+	<link rel="stylesheet" href="/templates/RePelisHD/css/front.mobile.min.css?v=4">
+	<link rel="stylesheet" href="/templates/RePelisHD/css/custom.css">
+	
+<script src="/engine/classes/js/jquery3.js?v=ea52b" type="ba8498bdcd062bfb3201d75c-text/javascript"></script>
+<script src="/engine/classes/js/jqueryui3.js?v=ea52b" defer type="ba8498bdcd062bfb3201d75c-text/javascript"></script>
+<script src="/engine/classes/js/dle_js.js?v=ea52b" defer type="ba8498bdcd062bfb3201d75c-text/javascript"></script>
+<script src="/engine/classes/masha/masha.js?v=ea52b" defer type="ba8498bdcd062bfb3201d75c-text/javascript"></script>
+	<!-- <script src="/templates/RePelisHD/js/jquery-migrate.min.js"></script> -->
+	<script src="/templates/RePelisHD/js/lazyload.js" type="ba8498bdcd062bfb3201d75c-text/javascript"></script>
+	<script src="/templates/RePelisHD/js/pwsscrollbar.js" type="ba8498bdcd062bfb3201d75c-text/javascript"></script>
+	<script src="/templates/RePelisHD/js/owlcarousel.js" type="ba8498bdcd062bfb3201d75c-text/javascript"></script>
+	<script src="/templates/RePelisHD/js/idtabs.js" type="ba8498bdcd062bfb3201d75c-text/javascript"></script>
+	<script src="/templates/RePelisHD/js/isrepeater.js" type="ba8498bdcd062bfb3201d75c-text/javascript"></script>
+	<script src="/templates/RePelisHD/js/front.ajax.min.js" type="ba8498bdcd062bfb3201d75c-text/javascript"></script>
+	<link rel="icon" href="/templates/RePelisHD/images/favicon.png" sizes="32x32">
+	<link rel="icon" href="/templates/RePelisHD/images/favicon.png" sizes="192x192">
+	<link rel="apple-touch-icon" href"/templates/RePelisHD/images/favicon.png">
+	<meta name="msapplication-TileImage" content="/templates/RePelisHD/images/favicon.png">
+<meta name="google-site-verification" content="zKWFfTaf1Mljqjhmc86Y4uToR71dvMzDhVS9SXYT1nM" />
+<meta name="google-site-verification" content="Liaya4gIzDksC1oiqCXw0WWZaAZzAMOPxUORjgnve10" />
+</head>
+<script type="ba8498bdcd062bfb3201d75c-text/javascript">
+<!--
+var dle_root       = '/';
+var dle_admin      = '';
+var dle_login_hash = '8716bfc6c5bc0ad622f8dde4878776d17479a2fb';
+var dle_group      = 5;
+var dle_skin       = 'RePelisHD';
+var dle_wysiwyg    = '2';
+var quick_wysiwyg  = '2';
+var dle_min_search = '4';
+var dle_act_lang   = ["Yes", "No", "Enter", "Cancel", "Save", "Delete", "Loading. Please, wait..."];
+var menu_short     = 'Quick edit';
+var menu_full      = 'Full edit';
+var menu_profile   = 'View profile';
+var menu_send      = 'Send message';
+var menu_uedit     = 'Admin Center';
+var dle_info       = 'Information';
+var dle_confirm    = 'Confirm';
+var dle_prompt     = 'Enter the information';
+var dle_req_field  = ["Fill the name field", "Fill the message field", "Fill the field with the subject of the message"];
+var dle_del_agree  = 'Are you sure you want to delete it? This action cannot be undone';
+var dle_spam_agree = 'Are you sure you want to mark the user as a spammer? This will remove all his comments';
+var dle_c_title    = 'Send a complaint';
+var dle_complaint  = 'Enter the text of your complaint to the Administration:';
+var dle_mail       = 'Your e-mail:';
+var dle_big_text   = 'Highlighted section of text is too large.';
+var dle_orfo_title = 'Enter a comment to the detected error on the page for Administration ';
+var dle_p_send     = 'Send';
+var dle_p_send_ok  = 'Notification has been sent successfully ';
+var dle_save_ok    = 'Changes are saved successfully. Refresh the page?';
+var dle_reply_title= 'Reply to the comment';
+var dle_tree_comm  = '0';
+var dle_del_news   = 'Delete article';
+var dle_sub_agree  = 'Do you really want to subscribe to this article’s comments?';
+var dle_captcha_type  = '0';
+var dle_share_interesting  = ["Share a link to the selected text", "Twitter", "Facebook", "Вконтакте", "Direct Link:", "Right-click and select «Copy Link»"];
+var DLEPlayerLang     = {prev: 'Previous',next: 'Next',play: 'Play',pause: 'Pause',mute: 'Mute', unmute: 'Unmute', settings: 'Settings', enterFullscreen: 'Enable full screen mode', exitFullscreen: 'Disable full screen mode', speed: 'Speed', normal: 'Normal', quality: 'Quality', pip: 'PiP mode'};
+var allow_dle_delete_news   = false;
+
+//-->
+</script>
+<body class="home blog">
+<ins class="604c7625" data-key="d7da2793-cc3a-4d10-a59e-1cb9b54c23c7" data-cp-host="94077da8ba214d4d91fdf58e7cffceec|repelishd.cam" data-cp-domain="37097cad0d42436db1131930350b25c3|3|repelishd.cam"></ins>
+<!-- <ins class="01d94676" data-key="81d3823bb8efee7c3bfec7fff1e3a048" data-cp-host="482d7705472b981e481d9fec3870b604|99|repelishd.cam" data-cp-domain="482d7705472b981e481d9fec3870b604|99|repelishd.cam"></ins> -->
+	<div id="dt_contenedor">
+		<header id="header" class="main">
+			<div class="hbox">
+				<div class="fix-hidden">
+					<div class="logo" title="RePelisHD - Ver Películas Online en Español Latino Castellano"> <a href="/"> <h1 class="text">RePelisHD</h1></a></div>
+					<div class="head-main-nav">
+							<ul id="main_header" class="main-header">
+								<li><a href="/pelicula/">Explorar</a></li>
+                                <li><a href="/series/">Series</a></li>
+								<li><a href="/cine/">Estrenos Cine <i>2025</i></a></li>
+								<li class="menu-item-has-children"><a href="#">Géneros</a>
+									<ul class="sub-menu">
+										<li><a href="https://repelishd.city/cine/">Cine</a></li><li><a href="https://repelishd.city/proximas-peliculas/">Próximas</a></li><li><a href="https://repelishd.city/belica/">Bélica</a></li><li><a href="https://repelishd.city/accion/">Acción</a></li><li><a href="https://repelishd.city/suspenso/">Suspenso</a></li><li><a href="https://repelishd.city/animacion/">Animación</a></li><li><a href="https://repelishd.city/aventuras/">Aventuras</a></li><li><a href="https://repelishd.city/biografia/">Biografia</a></li><li><a href="https://repelishd.city/ciencia-ficcion/">ciencia ficcion</a></li><li><a href="https://repelishd.city/comedia/">Comedia</a></li><li><a href="https://repelishd.city/crimen/">Crimen</a></li><li><a href="https://repelishd.city/documental/">Documental</a></li><li><a href="https://repelishd.city/drama/">Drama</a></li><li><a href="https://repelishd.city/familia/">Familia</a></li><li><a href="https://repelishd.city/fantasia/">Fantasía</a></li><li><a href="https://repelishd.city/guerra/">Guerra</a></li><li><a href="https://repelishd.city/historicas/">Históricas</a></li><li><a href="https://repelishd.city/intriga/">Intriga</a></li><li><a href="https://repelishd.city/misterio/">Misterio</a></li><li><a href="https://repelishd.city/musical/">Musical</a></li><li><a href="https://repelishd.city/terror/">Terror</a></li><li><a href="https://repelishd.city/thriller/">Thriller</a></li><li><a href="https://repelishd.city/romance/">Romance</a></li><li><a href="https://repelishd.city/reality/">Reality</a></li><li><a href="https://repelishd.city/western/">Western</a></li><li><a href="https://repelishd.city/series/">Series</a></li>
+
+									</ul>
+								</li>
+								<li class="menu-item-has-children"><a href="#">Por Año</a>
+									<ul class="sub-menu">
+                               <li><a style="color: #fff;" href="/xfsearch/year/2025">2025</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2024">2024</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2023">2023</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2022">2022</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2021">2021</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2020">2020</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2019">2019</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2018">2018</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2017">2017</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2016">2016</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2015">2015</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2014">2014</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2013">2013</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2012">2012</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2011">2011</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2010">2010</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2009">2009</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2008">2008</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2007">2007</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2006">2006</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2005">2005</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2004">2004</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2003">2003</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2002">2002</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2001">2001</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2000">2000</a></li>
+
+									</ul>
+								</li>
+								<li class="menu-item-has-children"><a>Idiomas</a>
+									<ul class="sub-menu">
+										<li><a href="/xfsearch/language/latino/">Latino</a></li>
+										<li><a href="/xfsearch/language/castellano/">Castellano</a></li>
+										<li><a href="/xfsearch/language/sub/">Subtitulado</a></li>
+									</ul>
+								</li>
+							</ul>
+						</div>
+					</div>
+					<div class="headitems">
+						<div id=advc-menu class="search">
+							<form method="get">
+								<input type="text" placeholder="Buscar..." id="story" name="story" autocomplete="off">
+								<button class="search-button" type="submit"><span class="fas fa-search"></span></button>
+								<input type="hidden" name="do" value="search">
+								<input type="hidden" name="subaction" value="search">
+							</form>
+						</div>
+					</div>
+				</div>
+			</div>
+		</header>
+
+		<div class="fixheadresp">
+			<header class="responsive">
+				<div class="nav"><a class="aresp nav-resp"></a></div>
+				<div class="search"><a class="aresp search-resp"></a></div>
+				<div class="logo"> <a href="/">
+						<h1 class='text'>RePelisHD | Ver Películas Online</h1>
+					</a></div>
+			</header>
+			<div class="search_responsive">
+        <form method="post" id="form-search-resp" class="form-resp-ab">
+					<input type="text" placeholder="Buscar..." name="story" autocomplete="off">
+					<button type="submit" class="search-button"><span class="fas fa-search"></span></button>
+					<input type="hidden" name="do" value="search">
+					<input type="hidden" name="subaction" value="search">
+				</form>
+      </div>
+			<div id="arch-menu" class="menuresp">
+				<div class=menu>
+					<div class="menu-menu-principal-container">
+						<ul id="main_header" class="resp">
+							<li><a href="/pelicula/">Explorar - Películas</a>
+	                        <li><a href="/cine/">Estrenos Cine <i>2023</i></a>
+							</li>
+							<li class="menu-item-has-children"><a href="#">Géneros</a>
+								<ul class="sub-menu">
+									<li><a href="https://repelishd.city/cine/">Cine</a></li><li><a href="https://repelishd.city/proximas-peliculas/">Próximas</a></li><li><a href="https://repelishd.city/belica/">Bélica</a></li><li><a href="https://repelishd.city/accion/">Acción</a></li><li><a href="https://repelishd.city/suspenso/">Suspenso</a></li><li><a href="https://repelishd.city/animacion/">Animación</a></li><li><a href="https://repelishd.city/aventuras/">Aventuras</a></li><li><a href="https://repelishd.city/biografia/">Biografia</a></li><li><a href="https://repelishd.city/ciencia-ficcion/">ciencia ficcion</a></li><li><a href="https://repelishd.city/comedia/">Comedia</a></li><li><a href="https://repelishd.city/crimen/">Crimen</a></li><li><a href="https://repelishd.city/documental/">Documental</a></li><li><a href="https://repelishd.city/drama/">Drama</a></li><li><a href="https://repelishd.city/familia/">Familia</a></li><li><a href="https://repelishd.city/fantasia/">Fantasía</a></li><li><a href="https://repelishd.city/guerra/">Guerra</a></li><li><a href="https://repelishd.city/historicas/">Históricas</a></li><li><a href="https://repelishd.city/intriga/">Intriga</a></li><li><a href="https://repelishd.city/misterio/">Misterio</a></li><li><a href="https://repelishd.city/musical/">Musical</a></li><li><a href="https://repelishd.city/terror/">Terror</a></li><li><a href="https://repelishd.city/thriller/">Thriller</a></li><li><a href="https://repelishd.city/romance/">Romance</a></li><li><a href="https://repelishd.city/reality/">Reality</a></li><li><a href="https://repelishd.city/western/">Western</a></li><li><a href="https://repelishd.city/series/">Series</a></li>
+
+								</ul>
+							</li>
+							<li class="menu-item-has-children"><a href="#">Por Año</a>
+								<ul class="sub-menu">
+                               <li><a style="color: #fff;" href="/xfsearch/year/2025">2025</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2024">2024</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2023">2023</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2022">2022</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2021">2021</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2020">2020</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2019">2019</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2018">2018</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2017">2017</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2016">2016</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2015">2015</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2014">2014</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2013">2013</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2012">2012</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2011">2011</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2010">2010</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2009">2009</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2008">2008</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2007">2007</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2006">2006</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2005">2005</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2004">2004</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2003">2003</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2002">2002</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2001">2001</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2000">2000</a></li>
+
+									</ul>
+								</li>
+								<li class="menu-item-has-children"><a>Idiomas</a>
+									<ul class="sub-menu">
+										<li><a href="/xfsearch/language/latino/">Latino</a></li>
+										<li><a href="/xfsearch/language/castellano/">Castellano</a></li>
+										<li><a href="/xfsearch/language/sub/">Subtitulado</a></li>
+									</ul>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div id="contenedor">
+			
+			
+			
+			<div id="single" class="dtsingle" itemscope="" itemtype="http://schema.org/Movie">
+				<div class="module">
+					<div class="content right normal">
+						
+						<div class="dt-breadcrumb breadcrumb_bottom">
+
+</div>
+<div class="sheader">
+  <div class="poster">
+    <img itemprop="image" src="/uploads/mini/cuimage/04/e1bee7f71fb1a047dfbc5a8477d754.jpg" alt="Entrevías online HD español repelishd" title="Entrevías online repelishd">
+  </div>
+  <div class="data">
+    <h1>ver serie Entrevías online</h1>
+    <div class="extra"> <span>2022</span><span class="country">España</span><span itemprop="duration" class="runtime">80 Min.</span><span>Series   Drama   Crimen</span><span>HD/castellano</span></div>
+    <div class="starstruck-ptype">
+      <div>
+        <div class="starstruck-wrap">
+          <div class="dt_rating_data">
+            <div class="starstruck starstruck-main" data-rating="7" data-type="post" style="cursor: pointer;">
+              <div id='ratig-layer-9662'>
+	<div class="rating" itemprop="aggregateRating" itemscope itemtype="http://schema.org/AggregateRating">
+		<ul class="unit-rating">
+		<li class="current-rating" style="width:70%;">70</li>
+		<li><a href="#" title="Useless" class="r1-unit" onclick="if (!window.__cfRLUnblockHandlers) return false; doRate('1', '9662'); return false;" data-cf-modified-ba8498bdcd062bfb3201d75c-="">1</a></li>
+		<li><a href="#" title="Poor" class="r2-unit" onclick="if (!window.__cfRLUnblockHandlers) return false; doRate('2', '9662'); return false;" data-cf-modified-ba8498bdcd062bfb3201d75c-="">2</a></li>
+		<li><a href="#" title="Fair" class="r3-unit" onclick="if (!window.__cfRLUnblockHandlers) return false; doRate('3', '9662'); return false;" data-cf-modified-ba8498bdcd062bfb3201d75c-="">3</a></li>
+		<li><a href="#" title="Good" class="r4-unit" onclick="if (!window.__cfRLUnblockHandlers) return false; doRate('4', '9662'); return false;" data-cf-modified-ba8498bdcd062bfb3201d75c-="">4</a></li>
+		<li><a href="#" title="Good" class="r5-unit" onclick="if (!window.__cfRLUnblockHandlers) return false; doRate('5', '9662'); return false;" data-cf-modified-ba8498bdcd062bfb3201d75c-="">5</a></li>
+		<li><a href="#" title="Good" class="r6-unit" onclick="if (!window.__cfRLUnblockHandlers) return false; doRate('6', '9662'); return false;" data-cf-modified-ba8498bdcd062bfb3201d75c-="">6</a></li>
+		<li><a href="#" title="Good" class="r7-unit" onclick="if (!window.__cfRLUnblockHandlers) return false; doRate('7', '9662'); return false;" data-cf-modified-ba8498bdcd062bfb3201d75c-="">7</a></li>
+		<li><a href="#" title="Good" class="r8-unit" onclick="if (!window.__cfRLUnblockHandlers) return false; doRate('8', '9662'); return false;" data-cf-modified-ba8498bdcd062bfb3201d75c-="">8</a></li>
+		<li><a href="#" title="Good" class="r9-unit" onclick="if (!window.__cfRLUnblockHandlers) return false; doRate('9', '9662'); return false;" data-cf-modified-ba8498bdcd062bfb3201d75c-="">9</a></li>
+		<li><a href="#" title="Excellent" class="r10-unit" onclick="if (!window.__cfRLUnblockHandlers) return false; doRate('10', '9662'); return false;" data-cf-modified-ba8498bdcd062bfb3201d75c-="">10</a></li>
+		</ul><meta itemprop="itemReviewed" content="Entrevías"><meta itemprop="worstRating" content="1"><meta itemprop="ratingCount" content="1"><meta itemprop="ratingValue" content="7"><meta itemprop="bestRating" content="10">
+	</div>
+</div>
+            </div>
+            <div class="starstruck-rating"> <span class="dt_rating_vgs">7.0</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+<span><div style="display: none"><strong>Descargar película o Ver Entrevías Online en Español Gratis, </strong></div><p>La historia de Tirso Abantos, un hombre de principios cuya existencia sosegada y rutinaria da un vuelco cuando su nieta adolescente irrumpe de lleno en su vida.</p><div style="display: none">..<a target="_blank" rel="nofollow" href="https://www.themoviedb.org/tv/128015">fuente</a></div></span>
+</div>
+</div>
+<!-- <div style="text-align: center; margin-bottom: 12px;">
+  <ins class="01d94676" data-key="06204f8a1f807df4131aaa5bd8c90b39" data-cp-host="37097cad0d42436db1131930350b25c3|2|repelishd.cam" data-cp-domain="37097cad0d42436db1131930350b25c3|2|repelishd.cam"></ins>
+</div> -->
+<div class="dooplay_player">
+  <div id="playcontainer" class="play isnd">
+    <div class="serie-menu">
+      <div id="tt_holder">
+        <div class="tt_season">
+          <span class="tt_label">Temporada</span>
+          <ul class="nav">
+            <li><a href="#season-1" data-toggle="tab">1</a></li>
+<li><a href="#season-2" data-toggle="tab">2</a></li>
+<li><a href="#season-3" data-toggle="tab">3</a></li>
+<li><a href="#season-4" data-toggle="tab">4</a></li>
+
+          </ul>
+        </div>
+        <div class="tt_series">
+          <span class="tt_label">Episodio</span>
+          <div class="tab-content">
+            <div class="tab-pane fade" id="season-1">
+  <ul>
+    <li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-l8702dmdxpwj.html" id="serie-1_1" data-num="1x1" data-title="Episode 1">1</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-l8702dmdxpwj.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-q2rr1jbxdkbg.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-l3pepebc96hu.html" id="serie-1_2" data-num="1x2" data-title="Episode 2">2</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-l3pepebc96hu.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-fza4p8aee5m1.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-n36bcrtuqphj.html" id="serie-1_3" data-num="1x3" data-title="Episode 3">3</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-n36bcrtuqphj.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-tvpf1kmk9w08.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-9566qubj1c0c.html" id="serie-1_4" data-num="1x4" data-title="Episode 4">4</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-9566qubj1c0c.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-5as8q41rm5c1.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-aacqt92ggsvs.html" id="serie-1_5" data-num="1x5" data-title="Episode 5">5</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-aacqt92ggsvs.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-ookgsw6raxmk.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-h7qgkt93fume.html" id="serie-1_6" data-num="1x6" data-title="Episode 6">6</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-h7qgkt93fume.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-zhsvpyplwtmc.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-t73p045pvfgb.html" id="serie-1_7" data-num="1x7" data-title="Episode 7">7</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-t73p045pvfgb.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-93eue2uhmxz7.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-00hw6ru1qldg.html" id="serie-1_8" data-num="1x8" data-title="Episode 8">8</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-00hw6ru1qldg.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-94zcddxjde3m.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+
+  </ul>
+</div>
+<div class="tab-pane fade" id="season-2">
+  <ul>
+    <li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-77mrr8qllu2d.html" id="serie-2_1" data-num="2x1" data-title="Episode 1">1</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-77mrr8qllu2d.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-afiscnlqcdlr.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-2y38bjy5pzt9.html" id="serie-2_2" data-num="2x2" data-title="Episode 2">2</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-2y38bjy5pzt9.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-01nsh0ru6uun.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-iciz09pgjlwi.html" id="serie-2_3" data-num="2x3" data-title="Episode 3">3</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-iciz09pgjlwi.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-9f8pfaclb4p8.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-wzqlc4osn7e7.html" id="serie-2_4" data-num="2x4" data-title="Episode 4">4</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-wzqlc4osn7e7.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-c46ljbyr6llc.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-86pw9o66q7kf.html" id="serie-2_5" data-num="2x5" data-title="Episode 5">5</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-86pw9o66q7kf.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-m2uns558xsom.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-jaexmv9vdk6o.html" id="serie-2_6" data-num="2x6" data-title="Episode 6">6</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-jaexmv9vdk6o.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-cp7w33gtggso.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-o7vadpw0wvnj.html" id="serie-2_7" data-num="2x7" data-title="Episode 7">7</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-o7vadpw0wvnj.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-gk9pey6hmv7y.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-nwcpblfcduhu.html" id="serie-2_8" data-num="2x8" data-title="Episode 8">8</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-nwcpblfcduhu.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-0e19xcgrgzye.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+
+  </ul>
+</div>
+<div class="tab-pane fade" id="season-3">
+  <ul>
+    <li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-4l54fep58m0u.html" id="serie-3_1" data-num="3x1" data-title="Episode 1">1</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-4l54fep58m0u.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-hcioub92918r.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-42pmi4vq0mi3.html" id="serie-3_2" data-num="3x2" data-title="Episode 2">2</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-42pmi4vq0mi3.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-4x3e3rfrfdlz.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-98k0iabq7tgl.html" id="serie-3_3" data-num="3x3" data-title="Episode 3">3</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-98k0iabq7tgl.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-c54794yn28ff.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-1d9dar0em5gm.html" id="serie-3_4" data-num="3x4" data-title="Episode 4">4</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-1d9dar0em5gm.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-3ejawnsqokat.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-il3151bwon1n.html" id="serie-3_5" data-num="3x5" data-title="Episode 5">5</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-il3151bwon1n.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-w0tbkpqrncbi.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-41o8ed3dr75v.html" id="serie-3_6" data-num="3x6" data-title="Episode 6">6</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-41o8ed3dr75v.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-cvxqgah2904j.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-z81y3lvbudku.html" id="serie-3_7" data-num="3x7" data-title="Episode 7">7</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-z81y3lvbudku.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-3mtfq7j5bza7.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-1vohcdr2e1rq.html" id="serie-3_8" data-num="3x8" data-title="Episode 8">8</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-1vohcdr2e1rq.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-zr3ayf3t82nr.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+
+  </ul>
+</div>
+<div class="tab-pane fade" id="season-4">
+  <ul>
+    <li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-allgcpcghmkb.html" id="serie-4_1" data-num="4x1" data-title="Episode 1">1</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-allgcpcghmkb.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-vpulsdlssa9y.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-jkyid5ey8ft3.html" id="serie-4_2" data-num="4x2" data-title="Episode 2">2</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-jkyid5ey8ft3.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-trx3bmrr9ouf.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-nj1234e5d9rg.html" id="serie-4_3" data-num="4x3" data-title="Episode 3">3</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-nj1234e5d9rg.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-dshgn8c27y28.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-pu9zutctpx4f.html" id="serie-4_4" data-num="4x4" data-title="Episode 4">4</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-pu9zutctpx4f.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-ownztfepc7yy.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-4je6j8hakvzs.html" id="serie-4_5" data-num="4x5" data-title="Episode 5">5</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-4je6j8hakvzs.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-a53qvrmbftdl.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-vjrc6mjc2f19.html" id="serie-4_6" data-num="4x6" data-title="Episode 6">6</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-vjrc6mjc2f19.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-a40tz2w16pb7.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-zcejero6txir.html" id="serie-4_7" data-num="4x7" data-title="Episode 7">7</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-zcejero6txir.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-bf2fmvar72ty.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+<li>
+  <a href="#" allowfullscreen data-link="https://supervideo.tv/embed-3yepsnv0064s.html" id="serie-4_8" data-num="4x8" data-title="Episode 8">8</a>
+
+  <div class="mirrors">
+      <a href="#" data-m="sup" data-link="https://supervideo.tv/embed-3yepsnv0064s.html"><img src="/templates/RePelisHD/images/super.png?v=3" alt="">Supervideo</a>
+      <a href="#" data-m="dropload" data-link="https://dropload.io/embed-h4rgtacw54kj.html"><img src="/templates/RePelisHD/images/dropload.png?v=3" alt="">Dropload</a>
+    </div>
+</li>
+
+  </ul>
+</div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="dooplay_player_response">
+      <div class="pframe  udvb-container"><iframe class="metaframe rptss" src="" scrolling="no" allow="autoplay; encrypted-media" allowfullscreen="" frameborder="0"></iframe></div>
+    </div>
+  </div>
+</div>
+<script type="ba8498bdcd062bfb3201d75c-text/javascript">
+  var show_id = 9662;
+</script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js" type="ba8498bdcd062bfb3201d75c-text/javascript"></script>
+<script src="/templates/RePelisHD/js/jquery.cookie.min.js" type="ba8498bdcd062bfb3201d75c-text/javascript"></script>
+<link rel="stylesheet" href="/templates/RePelisHD/css/series.css?v=22">
+<script src="/templates/RePelisHD/js/player.js?3" type="ba8498bdcd062bfb3201d75c-text/javascript"></script>
+
+<div style="padding: 10px 0;clear: both;">
+  <div class="col-12">
+    <div class="su-spoiler-btn" data-toggle="collapse" data-target="#se-accordion">Lista completa de enlaces Streaming / Download</div>
+    <div class="su-accordion collapse show" id="se-accordion">
+      <div class="su-spoiler su-spoiler-style-default su-spoiler-icon-arrow">
+  <div class="su-spoiler-title" data-toggle="collapse" data-target="#se-ac-1"><span class="su-spoiler-icon"></span>Episodio 1</div>
+  <div class="su-spoiler-content su-clearfix collapse" id="se-ac-1">
+    1x1 Episode 1 – <a target="_blank" href="https://supervideo.tv/l8702dmdxpwj.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/q2rr1jbxdkbg">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+1x2 Episode 2 – <a target="_blank" href="https://supervideo.tv/l3pepebc96hu.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/fza4p8aee5m1">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+1x3 Episode 3 – <a target="_blank" href="https://supervideo.tv/n36bcrtuqphj.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/tvpf1kmk9w08">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+1x4 Episode 4 – <a target="_blank" href="https://supervideo.tv/9566qubj1c0c.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/5as8q41rm5c1">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+1x5 Episode 5 – <a target="_blank" href="https://supervideo.tv/aacqt92ggsvs.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/ookgsw6raxmk">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+1x6 Episode 6 – <a target="_blank" href="https://supervideo.tv/h7qgkt93fume.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/zhsvpyplwtmc">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+1x7 Episode 7 – <a target="_blank" href="https://supervideo.tv/t73p045pvfgb.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/93eue2uhmxz7">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+1x8 Episode 8 – <a target="_blank" href="https://supervideo.tv/00hw6ru1qldg.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/94zcddxjde3m">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+
+  </div>
+</div>
+<div class="su-spoiler su-spoiler-style-default su-spoiler-icon-arrow">
+  <div class="su-spoiler-title" data-toggle="collapse" data-target="#se-ac-2"><span class="su-spoiler-icon"></span>Episodio 2</div>
+  <div class="su-spoiler-content su-clearfix collapse" id="se-ac-2">
+    2x1 Episode 1 – <a target="_blank" href="https://supervideo.tv/77mrr8qllu2d.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/afiscnlqcdlr">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+2x2 Episode 2 – <a target="_blank" href="https://supervideo.tv/2y38bjy5pzt9.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/01nsh0ru6uun">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+2x3 Episode 3 – <a target="_blank" href="https://supervideo.tv/iciz09pgjlwi.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/9f8pfaclb4p8">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+2x4 Episode 4 – <a target="_blank" href="https://supervideo.tv/wzqlc4osn7e7.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/c46ljbyr6llc">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+2x5 Episode 5 – <a target="_blank" href="https://supervideo.tv/86pw9o66q7kf.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/m2uns558xsom">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+2x6 Episode 6 – <a target="_blank" href="https://supervideo.tv/jaexmv9vdk6o.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/cp7w33gtggso">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+2x7 Episode 7 – <a target="_blank" href="https://supervideo.tv/o7vadpw0wvnj.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/gk9pey6hmv7y">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+2x8 Episode 8 – <a target="_blank" href="https://supervideo.tv/nwcpblfcduhu.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/0e19xcgrgzye">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+
+  </div>
+</div>
+<div class="su-spoiler su-spoiler-style-default su-spoiler-icon-arrow">
+  <div class="su-spoiler-title" data-toggle="collapse" data-target="#se-ac-3"><span class="su-spoiler-icon"></span>Episodio 3</div>
+  <div class="su-spoiler-content su-clearfix collapse" id="se-ac-3">
+    3x1 Episode 1 – <a target="_blank" href="https://supervideo.tv/4l54fep58m0u.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/hcioub92918r">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+3x2 Episode 2 – <a target="_blank" href="https://supervideo.tv/42pmi4vq0mi3.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/4x3e3rfrfdlz">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+3x3 Episode 3 – <a target="_blank" href="https://supervideo.tv/98k0iabq7tgl.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/c54794yn28ff">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+3x4 Episode 4 – <a target="_blank" href="https://supervideo.tv/1d9dar0em5gm.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/3ejawnsqokat">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+3x5 Episode 5 – <a target="_blank" href="https://supervideo.tv/il3151bwon1n.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/w0tbkpqrncbi">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+3x6 Episode 6 – <a target="_blank" href="https://supervideo.tv/41o8ed3dr75v.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/cvxqgah2904j">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+3x7 Episode 7 – <a target="_blank" href="https://supervideo.tv/z81y3lvbudku.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/3mtfq7j5bza7">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+3x8 Episode 8 – <a target="_blank" href="https://supervideo.tv/1vohcdr2e1rq.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/zr3ayf3t82nr">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+
+  </div>
+</div>
+<div class="su-spoiler su-spoiler-style-default su-spoiler-icon-arrow">
+  <div class="su-spoiler-title" data-toggle="collapse" data-target="#se-ac-4"><span class="su-spoiler-icon"></span>Episodio 4</div>
+  <div class="su-spoiler-content su-clearfix collapse" id="se-ac-4">
+    4x1 Episode 1 – <a target="_blank" href="https://supervideo.tv/allgcpcghmkb.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/vpulsdlssa9y">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+4x2 Episode 2 – <a target="_blank" href="https://supervideo.tv/jkyid5ey8ft3.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/trx3bmrr9ouf">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+4x3 Episode 3 – <a target="_blank" href="https://supervideo.tv/nj1234e5d9rg.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/dshgn8c27y28">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+4x4 Episode 4 – <a target="_blank" href="https://supervideo.tv/pu9zutctpx4f.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/ownztfepc7yy">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+4x5 Episode 5 – <a target="_blank" href="https://supervideo.tv/4je6j8hakvzs.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/a53qvrmbftdl">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+4x6 Episode 6 – <a target="_blank" href="https://supervideo.tv/vjrc6mjc2f19.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/a40tz2w16pb7">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+4x7 Episode 7 – <a target="_blank" href="https://supervideo.tv/zcejero6txir.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/bf2fmvar72ty">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+4x8 Episode 8 – <a target="_blank" href="https://supervideo.tv/3yepsnv0064s.html">Supervideo</a>
+&nbsp; <a href="https://dropload.io/h4rgtacw54kj">Dropload</a>
+<!-- &nbsp;<a target="_blank" href="/engine/player.php?id=9662&s=1">Streamtape</a> -->
+<br />
+
+  </div>
+</div>
+
+    </div>
+  </div>
+</div>
+<div class="single_tabs">
+  <ul id="section" class="smenu idTabs">
+    <li><a id="main_ali" href="#info" class="selected"><i class="icon-info"></i> Información</a></li>
+    <li><a href="#cast"><i class="icon-video-camera"></i> Cast</a></li>
+  </ul>
+</div>
+<div id="info" class="sbox" style="">
+  <div itemprop="description" class="wp-content sinopxs">
+    <p>Estás por <strong>Ver Serie Entrevías Online</strong> en Español Gratis. La Serie Entrevías Completa Online en Español HD. Serie Entrevías online Estreno del 2022 Gratis. Ver <strong>Entrevías online HD</strong> Series streaming en idiomas: <strong>Español, Castellano, Latino</strong> o Inglés (Subtituladas).</p>
+  </div>
+  <div class="custom_fields"> <b class="variante">Título original</b> <span class="valor">Entrevías</span></div>
+  <div class="custom_fields"> <b class="variante">IMDb Rating</b> <span class="valor"> <b id="repimdb"><strong>7.0</strong> 6,212 votos</b> </span></div>
+  <div class="custom_fields"> <b class="variante">TMDb Rating</b> <span class="valor"><strong>0</strong></span></div>
+</div>
+<div id="cast" class="sbox fixidtab" style="display: none;">
+  <h2>Director</h2>
+  <div class="name"><a href="https://repelishd.city/xfsearch/director/David%20Bermejo/">David Bermejo</a></div>
+  <h2>Stars</h2>
+  <div class="name"><a href="https://repelishd.city/xfsearch/actors/Jose%20Coronado/">Jose Coronado</a>, <a href="https://repelishd.city/xfsearch/actors/Luis%20Zahera/">Luis Zahera</a>, <a href="https://repelishd.city/xfsearch/actors/Nona%20Sobo/">Nona Sobo</a>, <a href="https://repelishd.city/xfsearch/actors/Felipe%20Londo%C3%B1o/">Felipe Londoño</a>, <a href="https://repelishd.city/xfsearch/actors/Laura%20Ramos/">Laura Ramos</a>, <a href="https://repelishd.city/xfsearch/actors/Manuel%20Tallaf%C3%A9/">Manuel Tallafé</a>, <a href="https://repelishd.city/xfsearch/actors/Manolo%20Caro/">Manolo Caro</a>, <a href="https://repelishd.city/xfsearch/actors/Itziar%20Atienza/">Itziar Atienza</a>, <a href="https://repelishd.city/xfsearch/actors/Franky%20Mart%C3%ADn/">Franky Martín</a></div>
+</div>
+<style media="screen">
+  .name { padding-left: 20px; margin-bottom: 20px; }
+  .name a {color: #fff;}
+</style>
+<div id="linksx" class="fixidtab">
+  <div class="box_links"></div>
+</div>
+
+					</div>
+<div class="sidebar right scrolling">
+  <div class="fixed-sidebar-blank">
+    <aside id=dts_content_dtestados-2 class="widget doothemes_widget">
+      <h2 class="widget-title">Estrenos de Series</h2>
+      <div class="dtw_content destacados">
+        <a href="https://repelishd.city/ver-pelicula/22353-nikita-online-espanol.html" title="Nikita (2010)">
+  <img src="/uploads/mini/cuimage/f1/2da1691c21e2ce360846f098a0328f.jpg" alt="Nikita">
+</a><a href="https://repelishd.city/ver-pelicula/22351-louie-online-espanol.html" title="Louie (2010)">
+  <img src="/uploads/mini/cuimage/1b/11921de401c6f5a8317389c2742d14.jpg" alt="Louie">
+</a><a href="https://repelishd.city/ver-pelicula/22290-la-reina-de-las-sombras-online-espanol.html" title="La reina de las sombras (2010)">
+  <img src="/uploads/mini/cuimage/27/471533f3cd8b05cbc44af60476bbc8.jpg" alt="La reina de las sombras">
+</a><a href="https://repelishd.city/ver-pelicula/22156-wandance-online-espanol.html" title="Wandance (2025)">
+  <img src="/uploads/mini/cuimage/ed/35bc63e791870bd35c99707c520cca.jpg" alt="Wandance">
+</a><a href="https://repelishd.city/ver-pelicula/22097-vampirina-un-insti-de-miedo-online-espanol.html" title="Vampirina: Un insti de miedo (2025)">
+  <img src="/uploads/mini/cuimage/82/5782247bf941d8eaf4ceaa509ec06e.jpg" alt="Vampirina: Un insti de miedo">
+</a><a href="https://repelishd.city/ver-pelicula/10458-tulsa-king-online-espanol.html" title="Tulsa King (2022)">
+  <img src="/uploads/mini/cuimage/35/e0831bea04c71ea54df1af70a6cbb1.jpg" alt="Tulsa King">
+</a><a href="https://repelishd.city/ver-pelicula/20764-tougen-anki-online-espanol.html" title="Tougen Anki (2025)">
+  <img src="/uploads/mini/cuimage/38/9c663281fb36989a104ddcc5855dcd.jpg" alt="Tougen Anki">
+</a><a href="https://repelishd.city/ver-pelicula/21956-sanda-online-espanol.html" title="SANDA (2025)">
+  <img src="/uploads/mini/cuimage/ea/d502977233d5ca60b48012883f6b33.jpg" alt="SANDA">
+</a><a href="https://repelishd.city/ver-pelicula/16046-ranma1-2-online-espanol.html" title="Ranma1/2 (2024)">
+  <img src="/uploads/mini/cuimage/b3/f27cfeb3fbeea87c4e5897738998a2.jpg" alt="Ranma1/2">
+</a>
+      </div>
+    </aside>
+    <aside id="nav_menu-15" class="widget widget_nav_menu">
+      <h2 class="widget-title">Géneros</h2>
+      <div class="menu-menu-generos-container">
+        <ul id="menu-menu-generos" class="menu">
+          <li><a href="https://repelishd.city/cine/">Cine</a></li><li><a href="https://repelishd.city/proximas-peliculas/">Próximas</a></li><li><a href="https://repelishd.city/belica/">Bélica</a></li><li><a href="https://repelishd.city/accion/">Acción</a></li><li><a href="https://repelishd.city/suspenso/">Suspenso</a></li><li><a href="https://repelishd.city/animacion/">Animación</a></li><li><a href="https://repelishd.city/aventuras/">Aventuras</a></li><li><a href="https://repelishd.city/biografia/">Biografia</a></li><li><a href="https://repelishd.city/ciencia-ficcion/">ciencia ficcion</a></li><li><a href="https://repelishd.city/comedia/">Comedia</a></li><li><a href="https://repelishd.city/crimen/">Crimen</a></li><li><a href="https://repelishd.city/documental/">Documental</a></li><li><a href="https://repelishd.city/drama/">Drama</a></li><li><a href="https://repelishd.city/familia/">Familia</a></li><li><a href="https://repelishd.city/fantasia/">Fantasía</a></li><li><a href="https://repelishd.city/guerra/">Guerra</a></li><li><a href="https://repelishd.city/historicas/">Históricas</a></li><li><a href="https://repelishd.city/intriga/">Intriga</a></li><li><a href="https://repelishd.city/misterio/">Misterio</a></li><li><a href="https://repelishd.city/musical/">Musical</a></li><li><a href="https://repelishd.city/terror/">Terror</a></li><li><a href="https://repelishd.city/thriller/">Thriller</a></li><li><a href="https://repelishd.city/romance/">Romance</a></li><li><a href="https://repelishd.city/reality/">Reality</a></li><li><a href="https://repelishd.city/western/">Western</a></li><li><a href="https://repelishd.city/series/">Series</a></li>
+
+        </ul>
+      </div>
+    </aside>
+    <div class="dt_mainmeta">
+      <nav class="releases">
+        <h2>Años de Lanzamiento</h2>
+        <ul class="releases scrolling">
+          <li><a style="color: #fff;" href="/xfsearch/year/2025">2025</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2024">2024</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2023">2023</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2022">2022</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2021">2021</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2020">2020</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2019">2019</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2018">2018</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2017">2017</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2016">2016</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2015">2015</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2014">2014</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2013">2013</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2012">2012</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2011">2011</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2010">2010</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2009">2009</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2008">2008</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2007">2007</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2006">2006</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2005">2005</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2004">2004</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2003">2003</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2002">2002</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2001">2001</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2000">2000</a></li>
+
+        </ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+				</div>
+			</div>
+			
+			
+		</div>
+
+		<footer class="main">
+			<div class="fbox">
+				<div class="fcmpbox">
+					<div class="copy">© 2025 RepelisHD | Ver Películas Online en Español Castellano. Todos los derechos reservados.</div> <span class=top-page><a id=top-page><i class="fas fa-angle-up"></i></a></span>
+					<div class="fmenu">
+						<ul id="menu-abajo" class="menu">
+							<li><a href="https://cuevana.free/">Cuevana</a></li>
+							<li><a href="#">Contactanos</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</footer>
+	</div>
+<div style="display: none"><a href="https://www.liveinternet.ru/click"
+target="_blank"><img id="licnt78E0" width="88" height="31" style="border:0"
+title=""
+src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAEALAAAAAABAAEAAAIBTAA7"
+alt=""/></a><script type="ba8498bdcd062bfb3201d75c-text/javascript">(function(d,s){d.getElementById("licnt78E0").src=
+"https://counter.yadro.ru/hit?t52.6;r"+escape(d.referrer)+
+((typeof(s)=="undefined")?"":";s"+s.width+"*"+s.height+"*"+
+(s.colorDepth?s.colorDepth:s.pixelDepth))+";u"+escape(d.URL)+
+";h"+escape(d.title.substring(0,150))+";"+Math.random()})
+(document,screen)</script></div>
+	<script type="ba8498bdcd062bfb3201d75c-text/javascript">
+		jQuery(document).ready(function($) {
+			$("#featured-titles").owlCarousel({
+				autoPlay: false,
+				items: 4,
+				stopOnHover: true,
+				pagination: false,
+				itemsDesktop: [1199, 4],
+				itemsDesktopSmall: [980, 4],
+				itemsTablet: [768, 3],
+				itemsTabletSmall: false,
+				itemsMobile: [479, 2]
+			});
+			$(".nextf").click(function() {
+				$("#featured-titles").trigger("owl.next")
+			});
+			$(".prevf").click(function() {
+				$("#featured-titles").trigger("owl.prev")
+			});
+			$("#dt-tvshows").owlCarousel({
+				autoPlay: false,
+				items: 5,
+				stopOnHover: true,
+				pagination: false,
+				itemsDesktop: [1199, 5],
+				itemsDesktopSmall: [980, 5],
+				itemsTablet: [768, 4],
+				itemsTabletSmall: false,
+				itemsMobile: [479, 3]
+			});
+			$(".next4").click(function() {
+				$("#dt-tvshows").trigger("owl.next")
+			});
+			$(".prev4").click(function() {
+				$("#dt-tvshows").trigger("owl.prev")
+			});
+			$("#dt-episodes").owlCarousel({
+				autoPlay: false,
+				pagination: false,
+				items: 3,
+				stopOnHover: true,
+				itemsDesktop: [900, 3],
+				itemsDesktopSmall: [750, 3],
+				itemsTablet: [500, 2],
+				itemsMobile: [320, 1]
+			});
+			$(".next").click(function() {
+				$("#dt-episodes").trigger("owl.next")
+			});
+			$(".prev").click(function() {
+				$("#dt-episodes").trigger("owl.prev")
+			});
+			$("#dt-seasons").owlCarousel({
+				autoPlay: false,
+				items: 5,
+				stopOnHover: true,
+				pagination: false,
+				itemsDesktop: [1199, 5],
+				itemsDesktopSmall: [980, 5],
+				itemsTablet: [768, 4],
+				itemsTabletSmall: false,
+				itemsMobile: [479, 3]
+			});
+			$(".next2").click(function() {
+				$("#dt-seasons").trigger("owl.next")
+			});
+			$(".prev2").click(function() {
+				$("#dt-seasons").trigger("owl.prev")
+			});
+			$("#slider-movies").owlCarousel({
+				autoPlay: false,
+				items: 2,
+				stopOnHover: true,
+				pagination: true,
+				itemsDesktop: [1199, 2],
+				itemsDesktopSmall: [980, 2],
+				itemsTablet: [768, 2],
+				itemsTabletSmall: [600, 1],
+				itemsMobile: [479, 1]
+			});
+			$("#slider-tvshows").owlCarousel({
+				autoPlay: false,
+				items: 2,
+				stopOnHover: true,
+				pagination: true,
+				itemsDesktop: [1199, 2],
+				itemsDesktopSmall: [980, 2],
+				itemsTablet: [768, 2],
+				itemsTabletSmall: [600, 1],
+				itemsMobile: [479, 1]
+			});
+			$("#slider-movies-tvshows").owlCarousel({
+				autoPlay: false,
+				items: 2,
+				stopOnHover: true,
+				pagination: true,
+				itemsDesktop: [1199, 2],
+				itemsDesktopSmall: [980, 2],
+				itemsTablet: [768, 2],
+				itemsTabletSmall: [600, 1],
+				itemsMobile: [479, 1]
+			});
+			$(".reset").click(function(event) {
+				if (!confirm(dtGonza.reset_all)) {
+					event.preventDefault()
+				}
+			});
+			$(".addcontent").click(function(event) {
+				if (!confirm(dtGonza.manually_content)) {
+					event.preventDefault()
+				}
+			});
+		});
+	</script>
+	<script src="/templates/RePelisHD/js/front.scripts.min.js" type="ba8498bdcd062bfb3201d75c-text/javascript"></script>
+	
+<script type="ba8498bdcd062bfb3201d75c-text/javascript" async>
+  let aaScript = document.createElement("script");
+  aaScript.type = "text/javascript";
+  aaScript.src = "https://cvt-s2.agl003.com/o?" +
+  new URLSearchParams({
+    vst: [
+      encodeURIComponent(`_jMvNDg2NzEzYjYtO-IzOSWWNDRjLTgwNGYtODY5O-UwYzg3YTk3`)
+    ],
+    lang: 'en',
+    container: '.udvb-container',
+    cp: JSON.stringify({
+      domain: 'repelishd.cam',
+      host: '94077da8ba214d4d91fdf58e7cffceec|repelishd.cam',
+    }),
+  })
+  document.body.appendChild(aaScript);
+</script>
+
+<script async src="https://cvt-s2.agl003.com/o/s/114ceb8fd4b175d08f041c62576b2f82.js" type="ba8498bdcd062bfb3201d75c-text/javascript"></script>
+<script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="ba8498bdcd062bfb3201d75c-|49" defer></script></body>
+
+<!-- DataLife Engine Copyright SoftNews Media Group (http://dle-news.ru) -->

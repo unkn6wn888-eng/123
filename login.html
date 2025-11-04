@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>m8flix - Acceso</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        netflix: '#FF6B00',
+                        primary: '#FF6B00',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .shake {
+            animation: shake 0.5s ease-in-out;
+        }
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            10%, 30%, 50%, 70%, 90% { transform: translateX(-8px); }
+            20%, 40%, 60%, 80% { transform: translateX(8px); }
+        }
+    </style>
+</head>
+<body class="bg-black text-white min-h-screen flex items-center justify-center">
+    <div class="w-full max-w-md px-6">
+        <div class="text-center mb-8">
+            <div class="flex items-center justify-center mb-2">
+                <h1 class="text-primary text-6xl font-bold">m8flix</h1>
+                <span class="ml-2 px-2 py-1 text-xs font-semibold bg-primary text-white rounded" style="transform: translateY(-10px);">BETA</span>
+            </div>
+            <p class="text-gray-400 mt-2">Ingresa la contraseña para continuar</p>
+        </div>
+        
+        <form id="loginForm" class="space-y-4">
+            <div>
+                <input 
+                    type="password" 
+                    id="passwordInput"
+                    placeholder="Contraseña"
+                    class="w-full bg-gray-900 border border-gray-800 text-white px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition"
+                    autofocus
+                    required
+                >
+            </div>
+            
+            <div id="errorMessage" class="text-red-500 text-sm text-center opacity-0 transition-opacity">
+                Contraseña incorrecta
+            </div>
+            
+            <button 
+                type="submit" 
+                id="loginButton"
+                class="w-full bg-primary hover:bg-orange-600 text-white font-semibold py-3 rounded-lg transition transform hover:scale-105 active:scale-95"
+            >
+                Entrar
+            </button>
+        </form>
+    </div>
+
+    <script>
+        const form = document.getElementById('loginForm');
+        const passwordInput = document.getElementById('passwordInput');
+        const errorMessage = document.getElementById('errorMessage');
+        const loginButton = document.getElementById('loginButton');
+        
+
+        const PASSWORD_HASH = '83cf8b609de60036a8277bd0e96135751bbc07eb234256d4b65b893360651bf2';
+
+
+        async function sha256(message) {
+            const msgBuffer = new TextEncoder().encode(message);
+            const hashBuffer = await crypto.subtle.digest('SHA-256', msgBuffer);
+            const hashArray = Array.from(new Uint8Array(hashBuffer));
+            const hashHex = hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
+            return hashHex;
+        }
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const password = passwordInput.value;
+            const hashedPassword = await sha256(password);
+
+            if (hashedPassword === PASSWORD_HASH) {
+                sessionStorage.setItem('m8flix_auth', 'true');
+                window.location.href = '/';
+            } else {
+                errorMessage.style.opacity = '1';
+                passwordInput.value = '';
+                passwordInput.focus();
+                passwordInput.classList.add('shake');
+                setTimeout(() => {
+                    passwordInput.classList.remove('shake');
+                    errorMessage.style.opacity = '0';
+                }, 2000);
+            }
+        });
+
+        // Check if already authenticated
+        if (sessionStorage.getItem('m8flix_auth') === 'true') {
+            window.location.href = '/';
+        }
+
+        passwordInput.focus();
+    </script>
+</body>
+</html>

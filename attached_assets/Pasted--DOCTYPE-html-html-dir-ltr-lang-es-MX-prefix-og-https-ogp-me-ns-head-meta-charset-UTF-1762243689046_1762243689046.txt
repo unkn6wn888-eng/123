@@ -1,0 +1,1586 @@
+<!DOCTYPE html>
+<html dir=ltr lang=es-MX prefix="og: https://ogp.me/ns#">
+<head>
+	<meta charset="UTF-8">
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="apple-mobile-web-app-status-bar-style" content="black">
+	<meta name="mobile-web-app-capable" content="yes">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<meta name="theme-color" content="#000000">
+	<link rel='shortcut icon' href=/templates/RePelisHD/images/favicon.png type=image/x-icon>
+	<meta charset="utf-8">
+<title>Explorar y Ver las Películas Online Español en RePelisHD</title>
+<meta name="description" content="Explora el catálogo completo de Películas Online disponibles en RePelisHD. Disfruta de una amplia variedad de Películas en Español Online Gratis de diferentes estilos y temáticas.">
+<meta name="keywords" content="películas online, Películas en Español, catálogo completo, disponibles, RePelisHD, streaming, variedad">
+<meta name="generator" content="RePelisHD - Ver Películas Online en Español (https://repelishd.cam/)">
+<link rel="search" type="application/opensearchdescription+xml" href="https://repelishd.city/index.php?do=opensearch" title="RePelisHD - Ver Películas Online en Español latino, castellano Gratis">
+
+	<link rel="stylesheet" href="/templates/RePelisHD/css/style.min.css">
+	<link rel="stylesheet" href="/templates/RePelisHD/css/global.css">
+	<link rel="stylesheet" href="/templates/RePelisHD/css/engine.css">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto%3A300%2C400%2C500%2C700&#038;ver=2.5.5">
+	<link rel="stylesheet" href="/templates/RePelisHD/css/all.min.css">
+	<link rel="stylesheet" href="/templates/RePelisHD/css/front.owl.min.css">
+	<link rel="stylesheet" href="/templates/RePelisHD/css/front.icons.css">
+	<link rel="stylesheet" href="/templates/RePelisHD/css/front.crollbar.min.css">
+	<link rel="stylesheet" href="/templates/RePelisHD/css/front.style.min.css?v9">
+	<link rel="stylesheet" href="/templates/RePelisHD/css/colors.dark.min.css">
+	<link rel="stylesheet" href="/templates/RePelisHD/css/front.mobile.min.css?v=4">
+	<link rel="stylesheet" href="/templates/RePelisHD/css/custom.css">
+	
+<script src="/engine/classes/js/jquery3.js?v=ea52b"></script>
+<script src="/engine/classes/js/jqueryui3.js?v=ea52b" defer></script>
+<script src="/engine/classes/js/dle_js.js?v=ea52b" defer></script>
+	<!-- <script src="/templates/RePelisHD/js/jquery-migrate.min.js"></script> -->
+	<script src="/templates/RePelisHD/js/lazyload.js"></script>
+	<script src="/templates/RePelisHD/js/pwsscrollbar.js"></script>
+	<script src="/templates/RePelisHD/js/owlcarousel.js"></script>
+	<script src="/templates/RePelisHD/js/idtabs.js"></script>
+	<script src="/templates/RePelisHD/js/isrepeater.js"></script>
+	<script src="/templates/RePelisHD/js/front.ajax.min.js"></script>
+	<link rel="icon" href="/templates/RePelisHD/images/favicon.png" sizes="32x32">
+	<link rel="icon" href="/templates/RePelisHD/images/favicon.png" sizes="192x192">
+	<link rel="apple-touch-icon" href"/templates/RePelisHD/images/favicon.png">
+	<meta name="msapplication-TileImage" content="/templates/RePelisHD/images/favicon.png">
+<meta name="google-site-verification" content="zKWFfTaf1Mljqjhmc86Y4uToR71dvMzDhVS9SXYT1nM" />
+<meta name="google-site-verification" content="Liaya4gIzDksC1oiqCXw0WWZaAZzAMOPxUORjgnve10" />
+</head>
+<script>
+<!--
+var dle_root       = '/';
+var dle_admin      = '';
+var dle_login_hash = '8716bfc6c5bc0ad622f8dde4878776d17479a2fb';
+var dle_group      = 5;
+var dle_skin       = 'RePelisHD';
+var dle_wysiwyg    = '2';
+var quick_wysiwyg  = '2';
+var dle_min_search = '4';
+var dle_act_lang   = ["Yes", "No", "Enter", "Cancel", "Save", "Delete", "Loading. Please, wait..."];
+var menu_short     = 'Quick edit';
+var menu_full      = 'Full edit';
+var menu_profile   = 'View profile';
+var menu_send      = 'Send message';
+var menu_uedit     = 'Admin Center';
+var dle_info       = 'Information';
+var dle_confirm    = 'Confirm';
+var dle_prompt     = 'Enter the information';
+var dle_req_field  = ["Fill the name field", "Fill the message field", "Fill the field with the subject of the message"];
+var dle_del_agree  = 'Are you sure you want to delete it? This action cannot be undone';
+var dle_spam_agree = 'Are you sure you want to mark the user as a spammer? This will remove all his comments';
+var dle_c_title    = 'Send a complaint';
+var dle_complaint  = 'Enter the text of your complaint to the Administration:';
+var dle_mail       = 'Your e-mail:';
+var dle_big_text   = 'Highlighted section of text is too large.';
+var dle_orfo_title = 'Enter a comment to the detected error on the page for Administration ';
+var dle_p_send     = 'Send';
+var dle_p_send_ok  = 'Notification has been sent successfully ';
+var dle_save_ok    = 'Changes are saved successfully. Refresh the page?';
+var dle_reply_title= 'Reply to the comment';
+var dle_tree_comm  = '0';
+var dle_del_news   = 'Delete article';
+var dle_sub_agree  = 'Do you really want to subscribe to this article’s comments?';
+var dle_captcha_type  = '0';
+var dle_share_interesting  = ["Share a link to the selected text", "Twitter", "Facebook", "Вконтакте", "Direct Link:", "Right-click and select «Copy Link»"];
+var DLEPlayerLang     = {prev: 'Previous',next: 'Next',play: 'Play',pause: 'Pause',mute: 'Mute', unmute: 'Unmute', settings: 'Settings', enterFullscreen: 'Enable full screen mode', exitFullscreen: 'Disable full screen mode', speed: 'Speed', normal: 'Normal', quality: 'Quality', pip: 'PiP mode'};
+var allow_dle_delete_news   = false;
+
+//-->
+</script>
+<body class="home blog">
+<ins class="604c7625" data-key="d7da2793-cc3a-4d10-a59e-1cb9b54c23c7" data-cp-host="94077da8ba214d4d91fdf58e7cffceec|repelishd.cam" data-cp-domain="37097cad0d42436db1131930350b25c3|3|repelishd.cam"></ins>
+<!-- <ins class="01d94676" data-key="81d3823bb8efee7c3bfec7fff1e3a048" data-cp-host="482d7705472b981e481d9fec3870b604|99|repelishd.cam" data-cp-domain="482d7705472b981e481d9fec3870b604|99|repelishd.cam"></ins> -->
+	<div id="dt_contenedor">
+		<header id="header" class="main">
+			<div class="hbox">
+				<div class="fix-hidden">
+					<div class="logo" title="RePelisHD - Ver Películas Online en Español Latino Castellano"> <a href="/"> <h1 class="text">RePelisHD</h1></a></div>
+					<div class="head-main-nav">
+							<ul id="main_header" class="main-header">
+								<li><a href="/pelicula/">Explorar</a></li>
+                                <li><a href="/series/">Series</a></li>
+								<li><a href="/cine/">Estrenos Cine <i>2025</i></a></li>
+								<li class="menu-item-has-children"><a href="#">Géneros</a>
+									<ul class="sub-menu">
+										<li><a href="https://repelishd.city/cine/">Cine</a></li><li><a href="https://repelishd.city/proximas-peliculas/">Próximas</a></li><li><a href="https://repelishd.city/belica/">Bélica</a></li><li><a href="https://repelishd.city/accion/">Acción</a></li><li><a href="https://repelishd.city/suspenso/">Suspenso</a></li><li><a href="https://repelishd.city/animacion/">Animación</a></li><li><a href="https://repelishd.city/aventuras/">Aventuras</a></li><li><a href="https://repelishd.city/biografia/">Biografia</a></li><li><a href="https://repelishd.city/ciencia-ficcion/">ciencia ficcion</a></li><li><a href="https://repelishd.city/comedia/">Comedia</a></li><li><a href="https://repelishd.city/crimen/">Crimen</a></li><li><a href="https://repelishd.city/documental/">Documental</a></li><li><a href="https://repelishd.city/drama/">Drama</a></li><li><a href="https://repelishd.city/familia/">Familia</a></li><li><a href="https://repelishd.city/fantasia/">Fantasía</a></li><li><a href="https://repelishd.city/guerra/">Guerra</a></li><li><a href="https://repelishd.city/historicas/">Históricas</a></li><li><a href="https://repelishd.city/intriga/">Intriga</a></li><li><a href="https://repelishd.city/misterio/">Misterio</a></li><li><a href="https://repelishd.city/musical/">Musical</a></li><li><a href="https://repelishd.city/terror/">Terror</a></li><li><a href="https://repelishd.city/thriller/">Thriller</a></li><li><a href="https://repelishd.city/romance/">Romance</a></li><li><a href="https://repelishd.city/reality/">Reality</a></li><li><a href="https://repelishd.city/western/">Western</a></li><li><a href="https://repelishd.city/series/">Series</a></li>
+
+									</ul>
+								</li>
+								<li class="menu-item-has-children"><a href="#">Por Año</a>
+									<ul class="sub-menu">
+                               <li><a style="color: #fff;" href="/xfsearch/year/2025">2025</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2024">2024</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2023">2023</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2022">2022</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2021">2021</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2020">2020</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2019">2019</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2018">2018</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2017">2017</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2016">2016</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2015">2015</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2014">2014</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2013">2013</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2012">2012</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2011">2011</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2010">2010</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2009">2009</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2008">2008</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2007">2007</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2006">2006</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2005">2005</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2004">2004</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2003">2003</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2002">2002</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2001">2001</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2000">2000</a></li>
+
+									</ul>
+								</li>
+								<li class="menu-item-has-children"><a>Idiomas</a>
+									<ul class="sub-menu">
+										<li><a href="/xfsearch/language/latino/">Latino</a></li>
+										<li><a href="/xfsearch/language/castellano/">Castellano</a></li>
+										<li><a href="/xfsearch/language/sub/">Subtitulado</a></li>
+									</ul>
+								</li>
+							</ul>
+						</div>
+					</div>
+					<div class="headitems">
+						<div id=advc-menu class="search">
+							<form method="get">
+								<input type="text" placeholder="Buscar..." id="story" name="story" autocomplete="off">
+								<button class="search-button" type="submit"><span class="fas fa-search"></span></button>
+								<input type="hidden" name="do" value="search">
+								<input type="hidden" name="subaction" value="search">
+							</form>
+						</div>
+					</div>
+				</div>
+			</div>
+		</header>
+
+		<div class="fixheadresp">
+			<header class="responsive">
+				<div class="nav"><a class="aresp nav-resp"></a></div>
+				<div class="search"><a class="aresp search-resp"></a></div>
+				<div class="logo"> <a href="/">
+						<h1 class='text'>RePelisHD | Ver Películas Online</h1>
+					</a></div>
+			</header>
+			<div class="search_responsive">
+        <form method="post" id="form-search-resp" class="form-resp-ab">
+					<input type="text" placeholder="Buscar..." name="story" autocomplete="off">
+					<button type="submit" class="search-button"><span class="fas fa-search"></span></button>
+					<input type="hidden" name="do" value="search">
+					<input type="hidden" name="subaction" value="search">
+				</form>
+      </div>
+			<div id="arch-menu" class="menuresp">
+				<div class=menu>
+					<div class="menu-menu-principal-container">
+						<ul id="main_header" class="resp">
+							<li><a href="/pelicula/">Explorar - Películas</a>
+	                        <li><a href="/cine/">Estrenos Cine <i>2023</i></a>
+							</li>
+							<li class="menu-item-has-children"><a href="#">Géneros</a>
+								<ul class="sub-menu">
+									<li><a href="https://repelishd.city/cine/">Cine</a></li><li><a href="https://repelishd.city/proximas-peliculas/">Próximas</a></li><li><a href="https://repelishd.city/belica/">Bélica</a></li><li><a href="https://repelishd.city/accion/">Acción</a></li><li><a href="https://repelishd.city/suspenso/">Suspenso</a></li><li><a href="https://repelishd.city/animacion/">Animación</a></li><li><a href="https://repelishd.city/aventuras/">Aventuras</a></li><li><a href="https://repelishd.city/biografia/">Biografia</a></li><li><a href="https://repelishd.city/ciencia-ficcion/">ciencia ficcion</a></li><li><a href="https://repelishd.city/comedia/">Comedia</a></li><li><a href="https://repelishd.city/crimen/">Crimen</a></li><li><a href="https://repelishd.city/documental/">Documental</a></li><li><a href="https://repelishd.city/drama/">Drama</a></li><li><a href="https://repelishd.city/familia/">Familia</a></li><li><a href="https://repelishd.city/fantasia/">Fantasía</a></li><li><a href="https://repelishd.city/guerra/">Guerra</a></li><li><a href="https://repelishd.city/historicas/">Históricas</a></li><li><a href="https://repelishd.city/intriga/">Intriga</a></li><li><a href="https://repelishd.city/misterio/">Misterio</a></li><li><a href="https://repelishd.city/musical/">Musical</a></li><li><a href="https://repelishd.city/terror/">Terror</a></li><li><a href="https://repelishd.city/thriller/">Thriller</a></li><li><a href="https://repelishd.city/romance/">Romance</a></li><li><a href="https://repelishd.city/reality/">Reality</a></li><li><a href="https://repelishd.city/western/">Western</a></li><li><a href="https://repelishd.city/series/">Series</a></li>
+
+								</ul>
+							</li>
+							<li class="menu-item-has-children"><a href="#">Por Año</a>
+								<ul class="sub-menu">
+                               <li><a style="color: #fff;" href="/xfsearch/year/2025">2025</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2024">2024</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2023">2023</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2022">2022</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2021">2021</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2020">2020</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2019">2019</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2018">2018</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2017">2017</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2016">2016</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2015">2015</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2014">2014</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2013">2013</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2012">2012</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2011">2011</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2010">2010</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2009">2009</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2008">2008</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2007">2007</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2006">2006</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2005">2005</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2004">2004</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2003">2003</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2002">2002</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2001">2001</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2000">2000</a></li>
+
+									</ul>
+								</li>
+								<li class="menu-item-has-children"><a>Idiomas</a>
+									<ul class="sub-menu">
+										<li><a href="/xfsearch/language/latino/">Latino</a></li>
+										<li><a href="/xfsearch/language/castellano/">Castellano</a></li>
+										<li><a href="/xfsearch/language/sub/">Subtitulado</a></li>
+									</ul>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div id="contenedor">
+			
+			
+			<div class="module">
+				<div class="content right normal">
+					
+					<h1 class="heading-archive">Últimas películas agregadas</h1>
+					<!--include file="xsort/main.tpl"-->
+                                        <link href="/templates/RePelisHD/sfilter/assets/ion.rangeSlider.min.css?v=2" type="text/css" rel="stylesheet">
+<link href="/templates/RePelisHD/sfilter/assets/style.css?v=25" type="text/css" rel="stylesheet">
+<script src="/templates/RePelisHD/sfilter/assets/ion.rangeSlider.min.js?v=1"></script>
+<script src="/templates/RePelisHD/sfilter/assets/sfilter.js?v=15"></script>
+
+<div class="sfilter-wrapper none">
+        <div class="filter-wrapper">
+        <div class="filter-name-wrapper">
+            <div class="filter-name is_active">
+                Genres            </div>
+            <div class="filter-name-btn">
+            </div>
+        </div>
+        <div class="filter-values-wrapper multi">
+            <div class="filter-values">
+                                                                    <div class="value-wrapper">
+                                <input type="checkbox" name="genere" id="genere9" value="9" checked="checked">
+                                <label for="genere9">Series</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="checkbox" name="genere" id="genere23" value="23" >
+                                <label for="genere23">Cine/Estrenos</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="checkbox" name="genere" id="genere1" value="1" >
+                                <label for="genere1">Acción</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="checkbox" name="genere" id="genere2" value="2" >
+                                <label for="genere2">Animación</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="checkbox" name="genere" id="genere4" value="4" >
+                                <label for="genere4">Biografia</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="checkbox" name="genere" id="genere6" value="6" >
+                                <label for="genere6">Ciencia Ficcion</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="checkbox" name="genere" id="genere6" value="6" >
+                                <label for="genere6">Comedia</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="checkbox" name="genere" id="genere7" value="7" >
+                                <label for="genere7">Crimen</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="checkbox" name="genere" id="genere8" value="8" >
+                                <label for="genere8">Documental</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="checkbox" name="genere" id="genere10" value="10" >
+                                <label for="genere10">Drama</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="checkbox" name="genere" id="genere11" value="11" >
+                                <label for="genere11">Familia</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="checkbox" name="genere" id="genere12" value="12" >
+                                <label for="genere12">Fantasía</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="checkbox" name="genere" id="genere13" value="13" >
+                                <label for="genere13">Guerra</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="checkbox" name="genere" id="genere14" value="14" >
+                                <label for="genere14">Históricas</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="checkbox" name="genere" id="genere15" value="15" >
+                                <label for="genere15">Intriga</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="checkbox" name="genere" id="genere16" value="16" >
+                                <label for="genere16">Misterio</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="checkbox" name="genere" id="genere17" value="17" >
+                                <label for="genere17">Musical</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="checkbox" name="genere" id="genere18" value="18" >
+                                <label for="genere18">Terror</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="checkbox" name="genere" id="genere19" value="19" >
+                                <label for="genere19">Thriller</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="checkbox" name="genere" id="genere20" value="20" >
+                                <label for="genere20">Romance</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="checkbox" name="genere" id="genere24" value="24" >
+                                <label for="genere24">Reality</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="checkbox" name="genere" id="genere21" value="21" >
+                                <label for="genere21">Western</label>
+                            </div>
+                                                                </div>
+            <div class="filter-btn"><span>Aplicar - Buscar</span></div>
+            <div class="filter-close-btn"></div>
+        </div>
+    </div>
+        <div class="filter-wrapper">
+        <div class="filter-name-wrapper">
+            <div class="filter-name">
+                Año            </div>
+            <div class="filter-name-btn">
+            </div>
+        </div>
+        <div class="filter-values-wrapper range">
+            <div class="filter-values">
+                                        <input type="text" id="yearsrange" name="years"/>
+                        <script type="text/javascript">
+                            $("#yearsrange").ionRangeSlider({
+                                type: "double",
+                                grid: true,
+                                prettify_enabled: false,
+                                min: 1930,
+                                max: 2024,
+                                from: 1930,
+                                to: 2024,
+                                step: 1                            });
+                        </script>
+                                    </div>
+            <div class="filter-btn"><span>Aplicar - Buscar</span></div>
+            <div class="filter-close-btn"></div>
+        </div>
+    </div>
+        <div class="filter-wrapper">
+        <div class="filter-name-wrapper">
+            <div class="filter-name">
+                IMDB            </div>
+            <div class="filter-name-btn">
+            </div>
+        </div>
+        <div class="filter-values-wrapper range">
+            <div class="filter-values">
+                                        <input type="text" id="ratingrange" name="rating"/>
+                        <script type="text/javascript">
+                            $("#ratingrange").ionRangeSlider({
+                                type: "double",
+                                grid: true,
+                                prettify_enabled: false,
+                                min: 1,
+                                max: 10,
+                                from: 1,
+                                to: 10,
+                                step: 0.1                            });
+                        </script>
+                                    </div>
+            <div class="filter-btn"><span>Aplicar - Buscar</span></div>
+            <div class="filter-close-btn"></div>
+        </div>
+    </div>
+        <div class="filter-wrapper">
+        <div class="filter-name-wrapper">
+            <div class="filter-name">
+                Calidad            </div>
+            <div class="filter-name-btn">
+            </div>
+        </div>
+        <div class="filter-values-wrapper one">
+            <div class="filter-values">
+                                                                    <div class="value-wrapper">
+                                <input type="radio" name="quality" id="qualityHD" value="HD" >
+                                <label for="qualityHD">HD</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="radio" name="quality" id="qualitySD" value="SD" >
+                                <label for="qualitySD">SD</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="radio" name="quality" id="qualityTS" value="TS" >
+                                <label for="qualityTS">TS</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="radio" name="quality" id="qualityCAM" value="CAM" >
+                                <label for="qualityCAM">CAM</label>
+                            </div>
+                                                                </div>
+            <div class="filter-btn"><span>Aplicar - Buscar</span></div>
+            <div class="filter-close-btn"></div>
+        </div>
+    </div>
+        <div class="filter-wrapper">
+        <div class="filter-name-wrapper">
+            <div class="filter-name is_active">
+                Audio            </div>
+            <div class="filter-name-btn">
+            </div>
+        </div>
+        <div class="filter-values-wrapper one">
+            <div class="filter-values">
+                                                                    <div class="value-wrapper">
+                                <input type="radio" name="language" id="languageLatino" value="Latino" >
+                                <label for="languageLatino">Latino</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="radio" name="language" id="languageCastellano" value="Castellano" checked="checked">
+                                <label for="languageCastellano">Castellano</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="radio" name="language" id="languagesub" value="sub" >
+                                <label for="languagesub">Subtitulado</label>
+                            </div>
+                                                                </div>
+            <div class="filter-btn"><span>Aplicar - Buscar</span></div>
+            <div class="filter-close-btn"></div>
+        </div>
+    </div>
+        <div class="filter-wrapper">
+        <div class="filter-name-wrapper">
+            <div class="filter-name">
+                País            </div>
+            <div class="filter-name-btn">
+            </div>
+        </div>
+        <div class="filter-values-wrapper one">
+            <div class="filter-values">
+                                                                    <div class="value-wrapper">
+                                <input type="radio" name="country" id="countryEspaña" value="España" >
+                                <label for="countryEspaña">España</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="radio" name="country" id="countryMéxico" value="México" >
+                                <label for="countryMéxico">México</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="radio" name="country" id="countryBrasil" value="Brasil" >
+                                <label for="countryBrasil">Brasil</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="radio" name="country" id="countryAlemania" value="Alemania" >
+                                <label for="countryAlemania">Alemania</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="radio" name="country" id="countryEstados Unidos" value="Estados Unidos" >
+                                <label for="countryEstados Unidos">Estados Unidos</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="radio" name="country" id="countryReino Unido" value="Reino Unido" >
+                                <label for="countryReino Unido">Reino Unido</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="radio" name="country" id="countryItalia" value="Italia" >
+                                <label for="countryItalia">Italia</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="radio" name="country" id="countryFrancia" value="Francia" >
+                                <label for="countryFrancia">Francia</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="radio" name="country" id="countryCanadá" value="Canadá" >
+                                <label for="countryCanadá">Canadá</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="radio" name="country" id="countryJapón" value="Japón" >
+                                <label for="countryJapón">Japón</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="radio" name="country" id="countryIndia" value="India" >
+                                <label for="countryIndia">India</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="radio" name="country" id="countryAustralia" value="Australia" >
+                                <label for="countryAustralia">Australia</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="radio" name="country" id="countryRusia" value="Rusia" >
+                                <label for="countryRusia">Rusia</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="radio" name="country" id="countryBélgica" value="Bélgica" >
+                                <label for="countryBélgica">Bélgica</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="radio" name="country" id="countryPolonia" value="Polonia" >
+                                <label for="countryPolonia">Polonia</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="radio" name="country" id="countryNoruega" value="Noruega" >
+                                <label for="countryNoruega">Noruega</label>
+                            </div>
+                                                                </div>
+            <div class="filter-btn"><span>Aplicar - Buscar</span></div>
+            <div class="filter-close-btn"></div>
+        </div>
+    </div>
+        <div class="filter-wrapper">
+        <div class="filter-name-wrapper">
+            <div class="filter-name is_active">
+                Popularidad            </div>
+            <div class="filter-name-btn">
+            </div>
+        </div>
+        <div class="filter-values-wrapper one">
+            <div class="filter-values">
+                                                                    <div class="value-wrapper">
+                                <input type="radio" name="sorting" id="sortingtoprating" value="toprating" >
+                                <label for="sortingtoprating">IMDB</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="radio" name="sorting" id="sortingnews_read" value="news_read" checked="checked">
+                                <label for="sortingnews_read">puntos de vista</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="radio" name="sorting" id="sortingfixed" value="fixed" >
+                                <label for="sortingfixed">Trending</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="radio" name="sorting" id="sortingtitle" value="title" >
+                                <label for="sortingtitle">Alfabético</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="radio" name="sorting" id="sortingtime" value="time" >
+                                <label for="sortingtime">Largometrajes (duración)</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="radio" name="sorting" id="sortingshortest" value="shortest" >
+                                <label for="sortingshortest">Cortometrajes (duración)</label>
+                            </div>
+                                                        <div class="value-wrapper">
+                                <input type="radio" name="sorting" id="sortingsoon" value="soon" >
+                                <label for="sortingsoon">Próximas</label>
+                            </div>
+                                                                </div>
+            <div class="filter-btn"><span>Aplicar - Buscar</span></div>
+            <div class="filter-close-btn"></div>
+        </div>
+    </div>
+    
+<!--    <div class="xsort-div xsort-div-clearall" title="Azzera filtri della ricerca"></div>-->
+    <div class="sfilter-clear" title="Cancelar"></div>
+    <!--Template not found: /templates/RePelisHD/xview.tpl-->
+    <!-- <div class="xsort-div xsort-div-filler" title="Ricerca avanzata"></div> -->
+</div>
+
+
+
+
+					
+					<div class="desc_category"></div>
+					<header><h2>Añadido recientemente</h2></header>
+					
+					<div class="items" id="dle-content">
+					  <article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/34/1179ef5b6475cf3f8fe3b7c69b0f14.jpg" alt="Invisible">
+		<div class="rating"><span class=icon-star2></span>6.6</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s1-e6</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/17183-invisible-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/17183-invisible-online-espanol.html">Invisible</a></h3> <span>2024</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/90/1543a98d1d1a337b7c8511fea073cb.jpg" alt="¿A qué estás esperando?">
+		<div class="rating"><span class=icon-star2></span>7.4</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s1-e7</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/17009-a-que-estas-esperando-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/17009-a-que-estas-esperando-online-espanol.html">¿A qué estás esperando?</a></h3> <span>2024</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/c7/05675442e0a3cadcf5856339a75f00.jpg" alt="Celeste">
+		<div class="rating"><span class=icon-star2></span>7.3</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s1-e6</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/16963-celeste-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/16963-celeste-online-espanol.html">Celeste</a></h3> <span>2024</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/ae/ef21a2279c0f50afb573dfe9e03f0d.jpg" alt="1992">
+		<div class="rating"><span class=icon-star2></span>6.3</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s1-e6</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/17182-1992-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/17182-1992-online-espanol.html">1992</a></h3> <span>2024</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/08/ad01264684f2a0e69fe5c17f67ae71.jpg" alt="Sensación de vivir">
+		<div class="rating"><span class=icon-star2></span>6.5</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s10-e27</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/16537-sensacion-de-vivir-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			<div class="latino"></div>
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/16537-sensacion-de-vivir-online-espanol.html">Sensación de vivir</a></h3> <span>1990</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/dc/4525b4b85c0786ca36ed210354ff94.jpg" alt="Los Hardacre">
+		<div class="rating"><span class=icon-star2></span>6.9</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s1-e5</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/16679-los-hardacre-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/16679-los-hardacre-online-espanol.html">Los Hardacre</a></h3> <span>2024</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/d5/eab6860e7876efecbd4c932fff7370.jpg" alt="Padre de familia">
+		<div class="rating"><span class=icon-star2></span>8.1</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s17-e20</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/17351-padre-de-familia-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			<div class="latino"></div>
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/17351-padre-de-familia-online-espanol.html">Padre de familia</a></h3> <span>1999</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/d2/3e2bd354181bbda372a9126d3896ca.jpg" alt="El otro lado">
+		<div class="rating"><span class=icon-star2></span>7.0</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s1-e6</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/17011-el-otro-lado-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/17011-el-otro-lado-online-espanol.html">El otro lado</a></h3> <span>2023</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/68/35811724c252d2297064dfa32f158d.jpg" alt="Asalto al Banco Central">
+		<div class="rating"><span class=icon-star2></span>7.5</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s1-e5</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/16588-asalto-al-banco-central-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/16588-asalto-al-banco-central-online-espanol.html">Asalto al Banco Central</a></h3> <span>2024</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/ad/16b760b19398b9a4552e5f93739e97.jpg" alt="Ángela">
+		<div class="rating"><span class=icon-star2></span>6.5</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s1-e6</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/16751-angela-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/16751-angela-online-espanol.html">Ángela</a></h3> <span>2024</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/17/625157f75571772fb0c7b1813a7d33.jpg" alt="NCIS: Criminología Naval">
+		<div class="rating"><span class=icon-star2></span>7.8</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s20-e22</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/13662-ncis-criminologia-naval-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			<div class="latino"></div>
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/13662-ncis-criminologia-naval-online-espanol.html">NCIS: Criminología Naval</a></h3> <span>2003</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/db/57b8d961a693bc71ae53a722f74a02.jpg" alt="Santuario">
+		<div class="rating"><span class=icon-star2></span>N/A</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s1-e1</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/17349-santuario-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/17349-santuario-online-espanol.html">Santuario</a></h3> <span>2024</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/bc/5a98f0e730ec44dcd7991ce8e40ca2.jpg" alt="The Head">
+		<div class="rating"><span class=icon-star2></span>6.8</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s3-e6</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/17319-the-head-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			<div class="latino"></div>
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/17319-the-head-online-espanol.html">The Head</a></h3> <span>2020</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/07/dcb60788443c535879c4b223163d3d.jpg" alt="Hasta que te mate">
+		<div class="rating"><span class=icon-star2></span>7.4</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s1-e4</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/16843-hasta-que-te-mate-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/16843-hasta-que-te-mate-online-espanol.html">Hasta que te mate</a></h3> <span>2024</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/5e/bb1b352f773e4a2be8356261f77a8c.jpg" alt="El caso del Sambre">
+		<div class="rating"><span class=icon-star2></span>8.0</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s1-e6</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/16823-el-caso-del-sambre-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/16823-el-caso-del-sambre-online-espanol.html">El caso del Sambre</a></h3> <span>2023</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/2e/341e38471e93b05bc70379b0bf4dee.jpg" alt="Alaska revelada">
+		<div class="rating"><span class=icon-star2></span>5.7</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s1-e3</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/17269-alaska-revelada-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/17269-alaska-revelada-online-espanol.html">Alaska revelada</a></h3> <span>2024</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/a8/1f2ada54420b200f8c71143c8f17d3.jpg" alt="La última noche en Tremor">
+		<div class="rating"><span class=icon-star2></span>6.0</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s1-e8</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/16343-la-ultima-noche-en-tremor-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/16343-la-ultima-noche-en-tremor-online-espanol.html">La última noche en Tremor</a></h3> <span>2024</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/dd/a0bff7a87f4b73b05a8e968fefa753.jpg" alt="El Cadáver Número 11">
+		<div class="rating"><span class=icon-star2></span>8.3</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s1-e1</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/17334-el-cadaver-numero-11-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/17334-el-cadaver-numero-11-online-espanol.html">El Cadáver Número 11</a></h3> <span>2024</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/e0/685c89481853d88006e584c9cb1cbe.jpg" alt="Un Nuevo Amanecer">
+		<div class="rating"><span class=icon-star2></span>6.2</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s1-e8</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/16899-un-nuevo-amanecer-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/16899-un-nuevo-amanecer-online-espanol.html">Un Nuevo Amanecer</a></h3> <span>2024</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/f9/2d2e861b889ad1ed152f232cb720fd.jpg" alt="Cicatriz">
+		<div class="rating"><span class=icon-star2></span>6.1</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s1-e8</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/16720-cicatriz-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/16720-cicatriz-online-espanol.html">Cicatriz</a></h3> <span>2024</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/7f/039895b00a50116b815168f7f5226f.jpg" alt="Desde el mañana">
+		<div class="rating"><span class=icon-star2></span>5.9</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s1-e8</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/16842-desde-el-manana-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/16842-desde-el-manana-online-espanol.html">Desde el mañana</a></h3> <span>2024</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/39/0fda13e00b3860cb5a24b443d8f7cf.jpg" alt="El padrino de Harlem">
+		<div class="rating"><span class=icon-star2></span>8.1</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s4-e10</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/10343-el-padrino-de-harlem-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			<div class="latino"></div>
+			
+			
+			<div class="castellano"></div>
+			
+			
+			<div class="subtitulado"></div>
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/10343-el-padrino-de-harlem-online-espanol.html">El padrino de Harlem</a></h3> <span>2019</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/26/34fbf84661fb96138202db028b88c8.jpg" alt="Perverso">
+		<div class="rating"><span class=icon-star2></span>5.4</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s1-e8</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/16900-perverso-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/16900-perverso-online-espanol.html">Perverso</a></h3> <span>2024</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/b0/b40133657ce3bf57ae2596b7653d21.jpg" alt="Modern Family">
+		<div class="rating"><span class=icon-star2></span>8.5</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s11-e17</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/17436-modern-family-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/17436-modern-family-online-espanol.html">Modern Family</a></h3> <span>2009</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/ce/56d50e41bb6f24caaa2168519d55ad.jpg" alt="Marbella">
+		<div class="rating"><span class=icon-star2></span>6.4</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s1-e6</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/16897-marbella-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/16897-marbella-online-espanol.html">Marbella</a></h3> <span>2024</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/04/e1bee7f71fb1a047dfbc5a8477d754.jpg" alt="Entrevías">
+		<div class="rating"><span class=icon-star2></span>7.0</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s4-e8</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/9662-entrevias-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/9662-entrevias-online-espanol.html">Entrevías</a></h3> <span>2022</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/ab/c9b29d89f70bd12d6e80eddf484902.jpg" alt="Ambición y mentiras">
+		<div class="rating"><span class=icon-star2></span>7.1</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s1-e6</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/16966-ambicion-y-mentiras-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/16966-ambicion-y-mentiras-online-espanol.html">Ambición y mentiras</a></h3> <span>2024</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/db/e26f0bf0e315fe9a231ac8df658a83.jpg" alt="Dilemma">
+		<div class="rating"><span class=icon-star2></span>6.6</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s1-e8</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/16845-dilemma-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/16845-dilemma-online-espanol.html">Dilemma</a></h3> <span>2024</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/f9/4caf0578c48dd6d488a22ae81a4632.jpg" alt="María Antonieta">
+		<div class="rating"><span class=icon-star2></span>7.3</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s1-e8</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/16722-maria-antonieta-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/16722-maria-antonieta-online-espanol.html">María Antonieta</a></h3> <span>2022</span>
+	</div>
+</article>
+<article class="item movies">
+	<div class="poster">
+    <img src="/uploads/mini/cuimage/77/e09834ae83dd665fc4e89d99701e0a.jpg" alt="Hierro">
+		<div class="rating"><span class=icon-star2></span>7.5</div>
+		<div class="mepo">
+
+
+			<span class="quality" style="background-color: #2944D5;">s2-e6</span>
+
+
+		</div> <a href="https://repelishd.city/ver-pelicula/17531-hierro-online-espanol.html">
+			<div class="see play1"></div>
+		</a>
+		<div class="audio">
+			
+			
+			<div class="castellano"></div>
+			
+			
+		</div>
+	</div>
+	<div class="data">
+		<h3><a href="https://repelishd.city/ver-pelicula/17531-hierro-online-espanol.html">Hierro</a></h3> <span>2019</span>
+	</div>
+</article>
+<div class="clearfix"></div>
+<div class="pagination">
+	<span><i id="prevpagination" class="fas fa-caret-left"></i></span>
+	<span>1</span> <a href="https://repelishd.city/pelicula/page/2/?genere=9&amp;language=Castellano&amp;sorting=news_read">2</a> <a href="https://repelishd.city/pelicula/page/3/?genere=9&amp;language=Castellano&amp;sorting=news_read">3</a> <a href="https://repelishd.city/pelicula/page/4/?genere=9&amp;language=Castellano&amp;sorting=news_read">4</a> <a href="https://repelishd.city/pelicula/page/5/?genere=9&amp;language=Castellano&amp;sorting=news_read">5</a> <a href="https://repelishd.city/pelicula/page/6/?genere=9&amp;language=Castellano&amp;sorting=news_read">6</a> <a href="https://repelishd.city/pelicula/page/7/?genere=9&amp;language=Castellano&amp;sorting=news_read">7</a> <a href="https://repelishd.city/pelicula/page/8/?genere=9&amp;language=Castellano&amp;sorting=news_read">8</a> <a href="https://repelishd.city/pelicula/page/9/?genere=9&amp;language=Castellano&amp;sorting=news_read">9</a> <a href="https://repelishd.city/pelicula/page/10/?genere=9&amp;language=Castellano&amp;sorting=news_read">10</a> <span class="nav_ext">...</span> <a href="https://repelishd.city/pelicula/page/14/?genere=9&amp;language=Castellano&amp;sorting=news_read">14</a>
+	<a href="https://repelishd.city/pelicula/page/2/"><i id="nextpagination" class="fas fa-caret-right"></i></a>
+</div>
+
+					</div>
+            <div class="sidebar right scrolling">
+  <div class="fixed-sidebar-blank">
+    <aside id=dts_content_dtestados-2 class="widget doothemes_widget">
+      <h2 class="widget-title">Películas Destacadas</h2>
+      <div class="dtw_content destacados">
+        <a href="https://repelishd.city/ver-pelicula/20427-exorcismo-el-ritual-online-espanol.html" title="Exorcismo: El Ritual (2025)">
+  <img src="/uploads/mini/cuimage/0f/85497f080352932995129b8a5442ae.jpg" alt="Exorcismo: El Ritual">
+</a><a href="https://repelishd.city/ver-pelicula/19083-crypto-la-apuesta-final-online-espanol.html" title="Crypto: La apuesta final (2025)">
+  <img src="/uploads/mini/cuimage/1f/7043378da53fdba44dc08313ee8a0d.jpg" alt="Crypto: La apuesta final">
+</a><a href="https://repelishd.city/ver-pelicula/20428-adivina-quien-muere-esta-noche-online-espanol.html" title="Adivina quién muere esta noche (2025)">
+  <img src="/uploads/mini/cuimage/76/df8337fc085a4fe0b3595b93aa6546.jpg" alt="Adivina quién muere esta noche">
+</a><a href="https://repelishd.city/ver-pelicula/20917-los-cuatro-fantasticos-primeros-pasos-online-espanol.html" title="Los Cuatro Fantásticos: Primeros pasos (2025)">
+  <img src="/uploads/mini/cuimage/54/451b425c4bb0b78b726dd1365fdd86.jpg" alt="Los Cuatro Fantásticos: Primeros pasos">
+</a><a href="https://repelishd.city/ver-pelicula/20614-the-shrouds-online-espanol.html" title="The Shrouds (2025)">
+  <img src="/uploads/mini/cuimage/f0/828c38094431d9f50c46c1f38f2476.jpg" alt="The Shrouds">
+</a><a href="https://repelishd.city/ver-pelicula/20847-june-and-john-online-espanol.html" title="June and John (2025)">
+  <img src="/uploads/mini/cuimage/3b/63bed6cdc992a1f95a83d257031dd6.jpg" alt="June and John">
+</a><a href="https://repelishd.city/ver-pelicula/21010-agarralo-como-puedas-online-espanol.html" title="Agárralo como puedas (2025)">
+  <img src="/uploads/mini/cuimage/d5/258a94c8834a9fd7d2a9234ba3aceb.jpg" alt="Agárralo como puedas">
+</a><a href="https://repelishd.city/ver-pelicula/21400-splitsville-online-espanol.html" title="Splitsville (2025)">
+  <img src="/uploads/mini/cuimage/2f/938ce3eda199e45f8455bb10e87cc8.jpg" alt="Splitsville">
+</a><a href="https://repelishd.city/ver-pelicula/21430-primitive-war-online-espanol.html" title="Primitive War (2025)">
+  <img src="/uploads/mini/cuimage/ef/4469efeaea8039f923e52abdf5ccb7.jpg" alt="Primitive War">
+</a>
+      </div>
+    </aside>
+     <aside id="nav_menu-15" class="widget widget_nav_menu">
+      <h2 class="widget-title">Géneros</h2>
+      <div class="menu-menu-generos-container">
+        <ul id="menu-menu-generos" class="menu">
+          <li><a href="https://repelishd.city/cine/">Cine</a></li><li><a href="https://repelishd.city/proximas-peliculas/">Próximas</a></li><li><a href="https://repelishd.city/belica/">Bélica</a></li><li><a href="https://repelishd.city/accion/">Acción</a></li><li><a href="https://repelishd.city/suspenso/">Suspenso</a></li><li><a href="https://repelishd.city/animacion/">Animación</a></li><li><a href="https://repelishd.city/aventuras/">Aventuras</a></li><li><a href="https://repelishd.city/biografia/">Biografia</a></li><li><a href="https://repelishd.city/ciencia-ficcion/">ciencia ficcion</a></li><li><a href="https://repelishd.city/comedia/">Comedia</a></li><li><a href="https://repelishd.city/crimen/">Crimen</a></li><li><a href="https://repelishd.city/documental/">Documental</a></li><li><a href="https://repelishd.city/drama/">Drama</a></li><li><a href="https://repelishd.city/familia/">Familia</a></li><li><a href="https://repelishd.city/fantasia/">Fantasía</a></li><li><a href="https://repelishd.city/guerra/">Guerra</a></li><li><a href="https://repelishd.city/historicas/">Históricas</a></li><li><a href="https://repelishd.city/intriga/">Intriga</a></li><li><a href="https://repelishd.city/misterio/">Misterio</a></li><li><a href="https://repelishd.city/musical/">Musical</a></li><li><a href="https://repelishd.city/terror/">Terror</a></li><li><a href="https://repelishd.city/thriller/">Thriller</a></li><li><a href="https://repelishd.city/romance/">Romance</a></li><li><a href="https://repelishd.city/reality/">Reality</a></li><li><a href="https://repelishd.city/western/">Western</a></li><li><a href="https://repelishd.city/series/">Series</a></li>
+
+        </ul>
+      </div>
+    </aside>
+    <div class="dt_mainmeta">
+      <nav class="releases">
+        <h2>Años de Lanzamiento</h2>
+        <ul class="releases scrolling">
+          <li><a style="color: #fff;" href="/xfsearch/year/2025">2025</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2024">2024</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2023">2023</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2022">2022</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2021">2021</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2020">2020</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2019">2019</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2018">2018</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2017">2017</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2016">2016</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2015">2015</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2014">2014</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2013">2013</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2012">2012</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2011">2011</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2010">2010</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2009">2009</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2008">2008</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2007">2007</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2006">2006</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2005">2005</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2004">2004</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2003">2003</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2002">2002</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2001">2001</a></li>
+<li><a style="color: #fff;" href="/xfsearch/year/2000">2000</a></li>
+
+        </ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+				</div>
+			</div>
+			
+			
+			
+		</div>
+
+		<footer class="main">
+			<div class="fbox">
+				<div class="fcmpbox">
+					<div class="copy">© 2025 RepelisHD | Ver Películas Online en Español Castellano. Todos los derechos reservados.</div> <span class=top-page><a id=top-page><i class="fas fa-angle-up"></i></a></span>
+					<div class="fmenu">
+						<ul id="menu-abajo" class="menu">
+							<li><a href="https://cuevana.free/">Cuevana</a></li>
+							<li><a href="#">Contactanos</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</footer>
+	</div>
+<div style="display: none"><a href="https://www.liveinternet.ru/click"
+target="_blank"><img id="licnt78E0" width="88" height="31" style="border:0"
+title=""
+src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAEALAAAAAABAAEAAAIBTAA7"
+alt=""/></a><script>(function(d,s){d.getElementById("licnt78E0").src=
+"https://counter.yadro.ru/hit?t52.6;r"+escape(d.referrer)+
+((typeof(s)=="undefined")?"":";s"+s.width+"*"+s.height+"*"+
+(s.colorDepth?s.colorDepth:s.pixelDepth))+";u"+escape(d.URL)+
+";h"+escape(d.title.substring(0,150))+";"+Math.random()})
+(document,screen)</script></div>
+	<script>
+		jQuery(document).ready(function($) {
+			$("#featured-titles").owlCarousel({
+				autoPlay: false,
+				items: 4,
+				stopOnHover: true,
+				pagination: false,
+				itemsDesktop: [1199, 4],
+				itemsDesktopSmall: [980, 4],
+				itemsTablet: [768, 3],
+				itemsTabletSmall: false,
+				itemsMobile: [479, 2]
+			});
+			$(".nextf").click(function() {
+				$("#featured-titles").trigger("owl.next")
+			});
+			$(".prevf").click(function() {
+				$("#featured-titles").trigger("owl.prev")
+			});
+			$("#dt-tvshows").owlCarousel({
+				autoPlay: false,
+				items: 5,
+				stopOnHover: true,
+				pagination: false,
+				itemsDesktop: [1199, 5],
+				itemsDesktopSmall: [980, 5],
+				itemsTablet: [768, 4],
+				itemsTabletSmall: false,
+				itemsMobile: [479, 3]
+			});
+			$(".next4").click(function() {
+				$("#dt-tvshows").trigger("owl.next")
+			});
+			$(".prev4").click(function() {
+				$("#dt-tvshows").trigger("owl.prev")
+			});
+			$("#dt-episodes").owlCarousel({
+				autoPlay: false,
+				pagination: false,
+				items: 3,
+				stopOnHover: true,
+				itemsDesktop: [900, 3],
+				itemsDesktopSmall: [750, 3],
+				itemsTablet: [500, 2],
+				itemsMobile: [320, 1]
+			});
+			$(".next").click(function() {
+				$("#dt-episodes").trigger("owl.next")
+			});
+			$(".prev").click(function() {
+				$("#dt-episodes").trigger("owl.prev")
+			});
+			$("#dt-seasons").owlCarousel({
+				autoPlay: false,
+				items: 5,
+				stopOnHover: true,
+				pagination: false,
+				itemsDesktop: [1199, 5],
+				itemsDesktopSmall: [980, 5],
+				itemsTablet: [768, 4],
+				itemsTabletSmall: false,
+				itemsMobile: [479, 3]
+			});
+			$(".next2").click(function() {
+				$("#dt-seasons").trigger("owl.next")
+			});
+			$(".prev2").click(function() {
+				$("#dt-seasons").trigger("owl.prev")
+			});
+			$("#slider-movies").owlCarousel({
+				autoPlay: false,
+				items: 2,
+				stopOnHover: true,
+				pagination: true,
+				itemsDesktop: [1199, 2],
+				itemsDesktopSmall: [980, 2],
+				itemsTablet: [768, 2],
+				itemsTabletSmall: [600, 1],
+				itemsMobile: [479, 1]
+			});
+			$("#slider-tvshows").owlCarousel({
+				autoPlay: false,
+				items: 2,
+				stopOnHover: true,
+				pagination: true,
+				itemsDesktop: [1199, 2],
+				itemsDesktopSmall: [980, 2],
+				itemsTablet: [768, 2],
+				itemsTabletSmall: [600, 1],
+				itemsMobile: [479, 1]
+			});
+			$("#slider-movies-tvshows").owlCarousel({
+				autoPlay: false,
+				items: 2,
+				stopOnHover: true,
+				pagination: true,
+				itemsDesktop: [1199, 2],
+				itemsDesktopSmall: [980, 2],
+				itemsTablet: [768, 2],
+				itemsTabletSmall: [600, 1],
+				itemsMobile: [479, 1]
+			});
+			$(".reset").click(function(event) {
+				if (!confirm(dtGonza.reset_all)) {
+					event.preventDefault()
+				}
+			});
+			$(".addcontent").click(function(event) {
+				if (!confirm(dtGonza.manually_content)) {
+					event.preventDefault()
+				}
+			});
+		});
+	</script>
+	<script src="/templates/RePelisHD/js/front.scripts.min.js"></script>
+	
+<script async src="https://cvt-s2.agl003.com/o/s/114ceb8fd4b175d08f041c62576b2f82.js"></script>
+</body>
+
+<!-- DataLife Engine Copyright SoftNews Media Group (http://dle-news.ru) -->
